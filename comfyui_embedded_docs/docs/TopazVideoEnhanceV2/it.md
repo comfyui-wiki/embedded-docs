@@ -2,6 +2,8 @@
 
 Il nodo **Topaz Video Enhance V2** dà nuova vita al video con una potente tecnologia di upscaling e recupero. Può aumentare la risoluzione di un video utilizzando diversi modelli di upscaler Topaz, regolare la frequenza dei fotogrammi tramite interpolazione dei fotogrammi e applicare impostazioni di potenziamento creative o realistiche.
 
+**Nota:** questo nodo è contrassegnato come deprecato nel codice sorgente.
+
 ## Input
 
 ### Input comuni
@@ -72,4 +74,4 @@ Le sezioni seguenti descrivono i sottoparametri visualizzati per ciascuna opzion
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/it.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

@@ -2,6 +2,8 @@
 
 Der **Topaz Video Enhance V2**-Node verleiht Videos mit leistungsstarker Upscaling- und Wiederherstellungstechnologie neues Leben. Er kann die Auflösung eines Videos mithilfe verschiedener Topaz-Upscaler-Modelle erhöhen, die Bildrate durch Frame-Interpolation anpassen und kreative oder realistische Verbesserungseinstellungen anwenden.
 
+**Hinweis:** Dieser Node ist im Quellcode als veraltet markiert.
+
 ## Eingaben
 
 ### Gemeinsame Eingaben
@@ -72,4 +74,4 @@ In den folgenden Abschnitten werden die Unterparameter beschrieben, die für jed
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/de.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

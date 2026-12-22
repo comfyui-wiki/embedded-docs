@@ -2,6 +2,8 @@
 
 O nó **Topaz Video Enhance V2** dá nova vida ao vídeo com tecnologia avançada de upscaling e recuperação. Ele pode aumentar a resolução de um vídeo usando diferentes modelos de upscaling Topaz, ajustar a taxa de quadros por meio de interpolação e aplicar configurações de aprimoramento criativas ou realistas.
 
+**Nota:** Este nó está marcado como obsoleto no código-fonte.
+
 ## Entradas
 
 ### Entradas comuns
@@ -72,4 +74,4 @@ As seções a seguir descrevem os subparâmetros que aparecem para cada opção 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/pt-BR.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

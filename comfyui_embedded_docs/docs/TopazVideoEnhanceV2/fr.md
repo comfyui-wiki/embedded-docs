@@ -2,6 +2,8 @@
 
 Le nœud **Topaz Video Enhance V2** donne une nouvelle vie aux vidéos grâce à une puissante technologie d’upscaling et de récupération. Il peut augmenter la résolution d’une vidéo à l’aide de différents modèles d’upscaler Topaz, ajuster la fréquence d’images par interpolation d’images et appliquer des paramètres d’amélioration créatifs ou réalistes.
 
+**Remarque :** Ce nœud est marqué comme obsolète dans le code source.
+
 ## Entrées
 
 ### Entrées communes
@@ -72,4 +74,4 @@ Les sections suivantes décrivent les sous-paramètres qui apparaissent pour cha
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/fr.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

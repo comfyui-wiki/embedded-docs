@@ -2,6 +2,8 @@
 
 **Topaz Video Enhance V2** ノードは、強力なアップスケーリングとリカバリ技術によって動画に新たな命を吹き込みます。さまざまな Topaz アップスケーラーモデルを使用して動画の解像度を高めたり、フレーム補間によってフレームレートを調整したり、クリエイティブまたはリアルな強調設定を適用したりできます。
 
+**注：** このノードはソースコード上で非推奨としてマークされています。
+
 ## 入力
 
 ### 共通入力
@@ -72,4 +74,4 @@
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

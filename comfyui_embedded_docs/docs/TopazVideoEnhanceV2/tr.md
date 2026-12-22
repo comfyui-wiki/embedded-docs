@@ -2,6 +2,8 @@
 
 **Topaz Video Enhance V2** düğümü, güçlü büyütme ve kurtarma teknolojisiyle videoya yeni bir soluk getirir. Farklı Topaz büyütme modellerini kullanarak videonun çözünürlüğünü artırabilir, kare enterpolasyonu ile kare hızını ayarlayabilir ve yaratıcı veya gerçekçi iyileştirme ayarları uygulayabilir.
 
+**Not:** Bu düğüm kaynak kodda kullanımdan kaldırılmış olarak işaretlenmiştir.
+
 ## Girdiler
 
 ### Ortak Girdiler
@@ -72,4 +74,4 @@ Aşağıdaki bölümler, `upscaler_model` ve `interpolation_model` seçicilerini
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

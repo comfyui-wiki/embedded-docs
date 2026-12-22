@@ -2,6 +2,8 @@
 
 The **Topaz Video Enhance V2** node breathes new life into video with powerful upscaling and recovery technology. It can increase the resolution of a video using different Topaz upscaler models, adjust the frame rate through frame interpolation, and apply creative or realistic enhancement settings.
 
+**ملاحظة:** تم وضع علامة على هذه العقدة على أنها مهملة في الكود المصدري.
+
 ## المدخلات
 
 ### المدخلات العامة
@@ -72,4 +74,4 @@ The **Topaz Video Enhance V2** node breathes new life into video with powerful u
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/ar.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

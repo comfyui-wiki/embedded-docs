@@ -2,6 +2,8 @@
 
 **Topaz Video Enhance V2** 节点借助强大的放大与修复技术，为视频注入新的活力。它可以使用不同的 Topaz 放大模型提高视频分辨率，通过帧插值调整帧率，并应用创意或写实增强设置。
 
+**注意：** 此节点在源代码中已被标记为弃用。
+
 ## 输入
 
 ### 通用输入
@@ -72,4 +74,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

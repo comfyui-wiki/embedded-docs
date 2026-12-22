@@ -2,6 +2,8 @@
 
 El nodo **Topaz Video Enhance V2** da nueva vida al video con potente tecnología de mejora de escala y recuperación. Puede aumentar la resolución de un video utilizando diferentes modelos de upscaler de Topaz, ajustar la velocidad de fotogramas mediante interpolación de fotogramas y aplicar configuraciones de mejora creativas o realistas.
 
+**Nota:** Este nodo está marcado como obsoleto en el código fuente.
+
 ## Entradas
 
 ### Entradas comunes
@@ -72,4 +74,4 @@ Las siguientes secciones describen los subparámetros que aparecen para cada opc
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/es.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`

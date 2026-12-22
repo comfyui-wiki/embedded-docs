@@ -2,6 +2,8 @@
 
 **Topaz Video Enhance V2** 節點藉由強大的解析度提升與修復技術，為影片注入新生命。它可使用不同的 Topaz 放大模型來提高影片解析度、透過幀插值調整幀率，並套用創意或寫實的增強設定。
 
+**注意：** 此節點在原始碼中標記為已棄用。
+
 ## 輸入
 
 ### 通用輸入
@@ -72,4 +74,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TopazVideoEnhanceV2/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `14627dc772a6a46a645517bd34b545e0986a84561e24bdfe810b67f791ee47e3`
+**Source fingerprint (SHA-256):** `43741440632b65806412688816e639006fcf1c9b95ae4c1c8eabe320d76cbb29`
