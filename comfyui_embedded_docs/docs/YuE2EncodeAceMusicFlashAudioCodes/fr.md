@@ -18,7 +18,7 @@ Le nœud YuE2 Encode ACE Music Flash Audio Codes encode les codes audio produits
 | Nom de sortie | Description | Type de données |
 |---------------|-------------|-----------------|
 | `CONDITIONING` | Conditionnement YuE2 construit à partir du style, des paroles et des codes audio d'entrée. | CONDITIONING |
-| `seconds` | Durée de la musique encodée en secondes. À connecter à Empty YuE2 Latent Audio. | FLOAT |
+| `secondes` | Durée de la musique encodée en secondes. À connecter à Empty YuE2 Latent Audio. | FLOAT |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/fr.md)
 

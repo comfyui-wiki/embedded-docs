@@ -18,7 +18,7 @@
 | نام خروجی | توضیحات | نوع داده |
 |-------------|-------------|-----------|
 | `CONDITIONING` | شرطی‌سازی YuE2 ساخته‌شده از سبک، متن ترانه و کدهای صوتی ورودی. | CONDITIONING |
-| `seconds` | مدت موسیقی رمزگذاری‌شده بر حسب ثانیه. آن را به Empty YuE2 Latent Audio متصل کنید. | FLOAT |
+| `ثانیه` | مدت موسیقی رمزگذاری‌شده بر حسب ثانیه. آن را به Empty YuE2 Latent Audio متصل کنید. | FLOAT |
 
 > این مستند با هوش مصنوعی تهیه شده است. اگر خطایی دیدید یا پیشنهادی برای بهبود دارید، خوشحال می‌شویم مشارکت کنید! [ویرایش در GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/fa.md)
 

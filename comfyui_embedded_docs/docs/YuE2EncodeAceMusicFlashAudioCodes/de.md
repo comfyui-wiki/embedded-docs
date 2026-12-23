@@ -18,7 +18,7 @@ Der Node YuE2 Encode ACE Music Flash Audio Codes kodiert die Audiocodes, die von
 | Ausgabenname | Beschreibung | Datentyp |
 |-------------|-------------|-----------|
 | `CONDITIONING` | YuE2-Conditioning, das aus dem Stil, dem Liedtext und den eingegebenen Audiocodes erstellt wurde. | CONDITIONING |
-| `seconds` | Dauer der kodierten Musik in Sekunden. Verbinden Sie diesen Wert mit Empty YuE2 Latent Audio. | FLOAT |
+| `Sekunden` | Dauer der kodierten Musik in Sekunden. Verbinden Sie diesen Wert mit Empty YuE2 Latent Audio. | FLOAT |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/de.md)
 

@@ -18,7 +18,7 @@ YuE2 Encode ACE Music Flash Audio Codes ノードは、ACE Music Flash Generate 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
 | `CONDITIONING` | スタイル、歌詞、入力オーディオコードから構築された YuE2 コンディショニング。 | CONDITIONING |
-| `seconds` | エンコードされた音楽の長さ（秒）。Empty YuE2 Latent Audio に接続してください。 | FLOAT |
+| `秒` | エンコードされた音楽の長さ（秒）。Empty YuE2 Latent Audio に接続してください。 | FLOAT |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/ja.md)
 

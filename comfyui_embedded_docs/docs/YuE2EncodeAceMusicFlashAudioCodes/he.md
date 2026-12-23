@@ -18,7 +18,7 @@
 | שם פלט | תיאור | סוג נתונים |
 |-------------|-------------|-----------|
 | `CONDITIONING` | Conditioning של YuE2 שנבנה מהסגנון, מהמילים ומקודי האודיו של הקלט. | CONDITIONING |
-| `seconds` | משך המוזיקה המקודדת בשניות. יש לחבר אותו ל-Empty YuE2 Latent Audio. | FLOAT |
+| `שניות` | משך המוזיקה המקודדת בשניות. יש לחבר אותו ל-Empty YuE2 Latent Audio. | FLOAT |
 
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/he.md)
 

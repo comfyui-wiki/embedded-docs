@@ -18,7 +18,7 @@ YuE2 Encode ACE Music Flash Audio Codes 節點會使用 YuE2 文字編碼器，�
 | 輸出名 | 描述 | 資料類型 |
 |-------------|-------------|-----------|
 | `CONDITIONING` | 由風格、歌詞與輸入音訊代碼建構的 YuE2 條件資訊。 | CONDITIONING |
-| `seconds` | 編碼後音樂的持續時間（秒）。將其連接到 Empty YuE2 Latent Audio。 | FLOAT |
+| `秒數` | 編碼後音樂的持續時間（秒）。將其連接到 Empty YuE2 Latent Audio。 | FLOAT |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/zh-TW.md)
 

@@ -18,7 +18,7 @@
 | اسم المخرج | الوصف | نوع البيانات |
 |-------------|-------------|-----------|
 | `CONDITIONING` | تكييف YuE2 المبني من الأسلوب والكلمات ورموز الصوت المدخلة. | CONDITIONING |
-| `seconds` | مدة الموسيقى المرمزة بالثواني. صِلْه بعقدة Empty YuE2 Latent Audio. | FLOAT |
+| `ثوانٍ` | مدة الموسيقى المرمزة بالثواني. صِلْه بعقدة Empty YuE2 Latent Audio. | FLOAT |
 
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/ar.md)
 

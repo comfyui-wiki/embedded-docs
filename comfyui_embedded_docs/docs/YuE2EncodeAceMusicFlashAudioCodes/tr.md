@@ -18,7 +18,7 @@ YuE2 Encode ACE Music Flash Audio Codes düğümü, ACE Music Flash Generate Mus
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
 | `CONDITIONING` | Stil, şarkı sözleri ve girdi ses kodlarından oluşturulan YuE2 koşullandırması. | CONDITIONING |
-| `seconds` | Kodlanan müziğin saniye cinsinden süresi. Bunu Empty YuE2 Latent Audio düğümüne bağlayın. | FLOAT |
+| `saniye` | Kodlanan müziğin saniye cinsinden süresi. Bunu Empty YuE2 Latent Audio düğümüne bağlayın. | FLOAT |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/YuE2EncodeAceMusicFlashAudioCodes/tr.md)
 
