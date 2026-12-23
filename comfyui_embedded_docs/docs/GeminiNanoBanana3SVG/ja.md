@@ -19,8 +19,8 @@ Gemini Nano Banana 3 SVG ノードは、Gemini Nano Banana 3 の SVG レイヤ�
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `svg` | 生成されたレイヤー付き SVG ドキュメント。 | SVG |
-| `image` | Google 自身による最終デザインのレンダリング。 | IMAGE |
+| `SVG` | 生成されたレイヤー付き SVG ドキュメント。 | SVG |
+| `画像` | Google 自身による最終デザインのレンダリング。 | IMAGE |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/ja.md)
 

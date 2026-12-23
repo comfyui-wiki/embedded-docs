@@ -20,7 +20,7 @@ El nodo Gemini Nano Banana 3 SVG convierte un diseño en un SVG editable por cap
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
 | `svg` | El documento SVG por capas generado. | SVG |
-| `image` | Renderizado propio de Google del diseño final. | IMAGE |
+| `imagen` | Renderizado propio de Google del diseño final. | IMAGE |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/es.md)
 

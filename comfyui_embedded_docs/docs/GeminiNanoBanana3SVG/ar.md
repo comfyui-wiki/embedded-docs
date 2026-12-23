@@ -19,8 +19,8 @@
 
 | Output Name | الوصف | نوع البيانات |
 |-------------|-------------|-----------|
-| `svg` | مستند SVG متعدد الطبقات المُنشأ. | SVG |
-| `image` | تصيير Google الخاص للتصميم النهائي. | IMAGE |
+| `SVG` | مستند SVG متعدد الطبقات المُنشأ. | SVG |
+| `صورة` | تصيير Google الخاص للتصميم النهائي. | IMAGE |
 
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/ar.md)
 

@@ -20,7 +20,7 @@ The Gemini Nano Banana 3 SVG 노드는 Gemini Nano Banana 3의 SVG 레이어링 
 | 출력 이름 | 설명 | 데이터 타입 |
 |-------------|-------------|-----------|
 | `svg` | 생성된 레이어드 SVG 문서입니다. | SVG |
-| `image` | 최종 디자인에 대한 Google 자체 렌더링 결과입니다. | IMAGE |
+| `이미지` | 최종 디자인에 대한 Google 자체 렌더링 결과입니다. | IMAGE |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/ko.md)
 

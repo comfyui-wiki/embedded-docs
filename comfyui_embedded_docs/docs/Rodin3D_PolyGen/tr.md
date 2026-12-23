@@ -69,7 +69,7 @@ Her kaynak seçeneği, kendi kaynak girdilerinin yanı sıra o kaynağa ait aşa
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
-| `model_file` | Seçilen dosya biçimindeki oluşturulan düşük poligonlu 3D model. | FILE3DANY |
+| `model_dosyası` | Seçilen dosya biçimindeki oluşturulan düşük poligonlu 3D model. | FILE3DANY |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_PolyGen/tr.md)
 

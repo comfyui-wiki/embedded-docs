@@ -20,7 +20,7 @@ Gemini Nano Banana 3 SVG 節點可將設計轉換為可編輯的分層 SVG、編
 | 輸出名稱 | 描述 | 資料類型 |
 |----------|------|----------|
 | `svg` | 產生的分層 SVG 文件。 | SVG |
-| `image` | Google 自身對最終設計的渲染結果。 | IMAGE |
+| `影像` | Google 自身對最終設計的渲染結果。 | IMAGE |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/zh-TW.md)
 

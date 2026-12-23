@@ -20,7 +20,7 @@ Il nodo Gemini Nano Banana 3 SVG trasforma un design in un SVG a livelli modific
 | Nome output | Descrizione | Tipo di dati |
 |-------------|-------------|--------------|
 | `svg` | Il documento SVG a livelli generato. | SVG |
-| `image` | Il rendering di Google del design finale. | IMAGE |
+| `immagine` | Il rendering di Google del design finale. | IMAGE |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/it.md)
 

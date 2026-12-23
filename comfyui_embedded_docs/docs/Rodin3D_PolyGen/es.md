@@ -69,7 +69,7 @@ Cada opción de origen muestra sus propias entradas de origen además de la conf
 
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
-| `model_file` | El modelo 3D low-poly generado en el formato de archivo seleccionado. | FILE3DANY |
+| `archivo_de_modelo` | El modelo 3D low-poly generado en el formato de archivo seleccionado. | FILE3DANY |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_PolyGen/es.md)
 

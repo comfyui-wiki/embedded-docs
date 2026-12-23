@@ -66,7 +66,7 @@ The Rodin 3D Rigging ノードは、Rodin API を使用して、3D キャラク�
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `model_file` | 選択したエクスポート形式のリグ付き 3D モデルです。アニメーションが設定されている場合は、選択したアニメーションが含まれます。 | FILE3DANY |
+| `モデルファイル` | 選択したエクスポート形式のリグ付き 3D モデルです。アニメーションが設定されている場合は、選択したアニメーションが含まれます。 | FILE3DANY |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_Rigging/ja.md)
 

@@ -66,7 +66,7 @@ El nodo Rodin 3D Rigging añade un esqueleto y pesos de piel a un personaje o cr
 
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
-| `model_file` | El modelo 3D con rigging en el formato de exportación seleccionado, con la animación elegida cuando se establece una. | FILE3DANY |
+| `archivo_de_modelo` | El modelo 3D con rigging en el formato de exportación seleccionado, con la animación elegida cuando se establece una. | FILE3DANY |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_Rigging/es.md)
 

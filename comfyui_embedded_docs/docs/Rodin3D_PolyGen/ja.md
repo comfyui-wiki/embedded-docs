@@ -69,7 +69,7 @@ Rodin 3D Smart Low-Poly ノードは、Rodin API を使用して、画像、テ�
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `model_file` | 選択したファイル形式で生成されたローポリ 3D モデルです。 | FILE3DANY |
+| `モデルファイル` | 選択したファイル形式で生成されたローポリ 3D モデルです。 | FILE3DANY |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_PolyGen/ja.md)
 

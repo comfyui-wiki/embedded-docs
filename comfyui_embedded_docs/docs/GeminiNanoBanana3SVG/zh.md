@@ -20,7 +20,7 @@ Gemini Nano Banana 3 SVG 节点使用 Gemini Nano Banana 3 的 SVG 分层模式�
 | 输出名称 | 描述 | 数据类型 |
 |-------------|-------------|-----------|
 | `svg` | 生成的分层 SVG 文档。 | SVG |
-| `image` | Google 自身对最终设计的渲染结果。 | IMAGE |
+| `图像` | Google 自身对最终设计的渲染结果。 | IMAGE |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/zh.md)
 

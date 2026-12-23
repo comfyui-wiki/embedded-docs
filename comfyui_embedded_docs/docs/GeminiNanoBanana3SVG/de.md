@@ -19,8 +19,8 @@ Der Gemini Nano Banana 3 SVG-Node verwandelt ein Design in ein bearbeitbares, me
 
 | Ausgabenname | Beschreibung | Datentyp |
 |-------------|-------------|-----------|
-| `svg` | Das generierte mehrschichtige SVG-Dokument. | SVG |
-| `image` | Googles eigene Render-Darstellung des endgültigen Designs. | IMAGE |
+| `SVG` | Das generierte mehrschichtige SVG-Dokument. | SVG |
+| `Bild` | Googles eigene Render-Darstellung des endgültigen Designs. | IMAGE |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/de.md)
 

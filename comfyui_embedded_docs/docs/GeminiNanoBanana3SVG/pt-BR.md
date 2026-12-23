@@ -20,7 +20,7 @@ O nó SVG do Gemini Nano Banana 3 transforma um design em um SVG em camadas edit
 | Nome da Saída | Descrição | Tipo de Dados |
 |-------------|-------------|-----------|
 | `svg` | O documento SVG em camadas gerado. | SVG |
-| `image` | Renderização do design final feita pelo próprio Google. | IMAGE |
+| `imagem` | Renderização do design final feita pelo próprio Google. | IMAGE |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/pt-BR.md)
 

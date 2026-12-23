@@ -20,7 +20,7 @@ Gemini Nano Banana 3 SVG düğümü, Gemini Nano Banana 3'ün SVG katmanlama mod
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
 | `svg` | Oluşturulan katmanlı SVG belgesi. | SVG |
-| `image` | Nihai tasarımın Google tarafından oluşturulan kendi render'ı. | IMAGE |
+| `görüntü` | Nihai tasarımın Google tarafından oluşturulan kendi render'ı. | IMAGE |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/tr.md)
 

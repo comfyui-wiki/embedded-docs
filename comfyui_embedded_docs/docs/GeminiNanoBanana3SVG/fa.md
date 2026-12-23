@@ -19,8 +19,8 @@
 
 | نام خروجی | توضیح | نوع داده |
 |-------------|-------------|-----------|
-| `svg` | سند SVG لایه‌ای تولیدشده. | SVG |
-| `image` | رندر خود Google از طرح نهایی. | IMAGE |
+| `SVG` | سند SVG لایه‌ای تولیدشده. | SVG |
+| `تصویر` | رندر خود Google از طرح نهایی. | IMAGE |
 
 > این مستند با هوش مصنوعی تهیه شده است. اگر خطایی دیدید یا پیشنهادی برای بهبود دارید، خوشحال می‌شویم مشارکت کنید! [ویرایش در GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/GeminiNanoBanana3SVG/fa.md)
 

@@ -66,7 +66,7 @@ Rodin 3D Rigging düğümü, Rodin API'sini kullanarak bir 3D karaktere veya yar
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
-| `model_file` | Seçilen dışa aktarma biçiminde, bir animasyon seçildiyse seçilen animasyonla birlikte riglenmiş 3D model. | FILE3DANY |
+| `model_dosyası` | Seçilen dışa aktarma biçiminde, bir animasyon seçildiyse seçilen animasyonla birlikte riglenmiş 3D model. | FILE3DANY |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Rodin3D_Rigging/tr.md)
 
