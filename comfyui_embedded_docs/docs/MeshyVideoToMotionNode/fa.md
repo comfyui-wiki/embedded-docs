@@ -14,7 +14,7 @@
 
 | نام خروجی | توضیح | نوع داده |
 |-------------|-------------|-----------|
-| `motion_task_id` | شناسه وظیفه کلیپ حرکتی تولیدشده، برای گره Meshy: Animate Model. | MESHY_MOTION_TASK_ID, STRING |
+| `شناسه_وظیفه_حرکت` | شناسه وظیفه کلیپ حرکتی تولیدشده، برای گره Meshy: Animate Model. | MESHY_MOTION_TASK_ID, STRING |
 | `GLB` | کلیپ حرکتی به‌صورت یک فایل GLB. | FILE3DGLB |
 
 > این مستند با هوش مصنوعی تهیه شده است. اگر خطایی دیدید یا پیشنهادی برای بهبود دارید، خوشحال می‌شویم مشارکت کنید! [ویرایش در GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/MeshyVideoToMotionNode/fa.md)

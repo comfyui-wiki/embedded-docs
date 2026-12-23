@@ -14,7 +14,7 @@
 
 | שם פלט | תיאור | סוג נתונים |
 |-------------|-------------|-----------|
-| `motion_task_id` | מזהה משימה של קליפ התנועה שנוצר, עבור הצומת Meshy: Animate Model. | MESHY_MOTION_TASK_ID, STRING |
+| `מזהה_משימת_תנועה` | מזהה משימה של קליפ התנועה שנוצר, עבור הצומת Meshy: Animate Model. | MESHY_MOTION_TASK_ID, STRING |
 | `GLB` | קליפ התנועה כקובץ GLB. | FILE3DGLB |
 
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/MeshyVideoToMotionNode/he.md)
