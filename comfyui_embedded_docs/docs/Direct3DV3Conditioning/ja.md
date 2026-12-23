@@ -28,9 +28,9 @@ Direct3D-V3 Conditioning ノードは、参照画像をエンコードし、メ�
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `positive` | このステージのエンコード済み画像とボクセル化されたスパース構造を含むポジティブコンディショニングです。 | CONDITIONING |
-| `negative` | このステージ用のネガティブコンディショニングです。 | CONDITIONING |
-| `LATENT` | このステージで生成された潜在表現で、サンプラーまたは Upsample Stage ノードに渡すために使用します。 | LATENT |
+| `ポジティブ` | このステージのエンコード済み画像とボクセル化されたスパース構造を含むポジティブコンディショニングです。 | CONDITIONING |
+| `ネガティブ` | このステージ用のネガティブコンディショニングです。 | CONDITIONING |
+| `LATENT` | このステージで生成された潜在表現で、サンプラーに渡すために使用します。サンプリング後の潜在表現は Upsample Stage ノードに渡します。 | LATENT |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/ja.md)
 

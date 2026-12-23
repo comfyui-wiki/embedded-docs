@@ -1,6 +1,6 @@
 # Viggle ريمكس الفيديو (شفاف)
 
-تستبدل عقدة Viggle Video Remix (Transparent) الشخص الرئيسي في الفيديو بشخصية من صورة باستخدام Viggle، وتعيد الإطارات مع قناع للشخصية. استخدم Join Image with Alpha وSave WEBM لكتابة فيديو شفاف. تتناسب التكلفة مع مدة الإخراج.
+تستبدل عقدة Viggle Video Remix (Transparent) الشخص الرئيسي في الفيديو بشخصية من صورة باستخدام Viggle، وتعيد الإطارات مع قناع للشخصية. استخدم Join Image with Alpha وSave WEBM لكتابة فيديو شفاف: اختر برنامج الترميز vp9 (يتجاهل av1 قناة ألفا) واضبط fps على 25 (القيمة الافتراضية 24). تتناسب التكلفة مع مدة الإخراج.
 
 ## المدخلات
 
@@ -17,8 +17,8 @@
 
 | اسم المخرج | الوصف | نوع البيانات |
 |-------------|-------------|-----------|
-| `images` | إطارات بمعدل 25 إطارًا في الثانية. | IMAGE |
-| `mask` | 1 حيث تكون الخلفية. استخدم Join Image with Alpha وSave WEBM للحصول على فيديو شفاف؛ وأضف Invert Mask قبل Image Composite Masked. | MASK |
+| `صور` | إطارات بمعدل 25 إطارًا في الثانية. اضبط fps في Save WEBM على 25؛ القيمة الافتراضية هي 24. | IMAGE |
+| `قناع` | 1 حيث تكون الخلفية. استخدم Join Image with Alpha وSave WEBM (برنامج الترميز vp9 فقط) للحصول على فيديو شفاف؛ وأضف Invert Mask قبل Image Composite Masked. | MASK |
 
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/ar.md)
 

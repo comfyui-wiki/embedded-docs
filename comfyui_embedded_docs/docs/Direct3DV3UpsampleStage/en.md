@@ -18,7 +18,7 @@ The Direct3D-V3 Upsample Stage node sets up the next stage of the cascade from t
 |-------------|-------------|-----------|
 | `positive` | Positive conditioning for this stage. | CONDITIONING |
 | `negative` | Negative conditioning for this stage. | CONDITIONING |
-| `LATENT` | The latent produced for this stage, to feed a sampler or the next Upsample Stage. | LATENT |
+| `LATENT` | The latent produced for this stage, to feed a sampler; the sampled latent goes to the next Upsample Stage node. | LATENT |
 
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/en.md)
 

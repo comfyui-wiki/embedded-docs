@@ -14,7 +14,7 @@ Direct3D-V3 Decode 노드는 입력 메시의 좌표계에서 Surface Nets를 �
 
 | 출력 이름 | 설명 | 데이터 유형 |
 |-------------|-------------|-----------|
-| `mesh` | 추출된 표면 메시입니다. | MESH |
+| `메시` | 추출된 표면 메시입니다. | MESH |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/ko.md)
 

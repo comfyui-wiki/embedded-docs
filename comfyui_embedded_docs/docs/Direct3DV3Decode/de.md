@@ -14,7 +14,7 @@ Der Direct3D-V3 Decode-Node extrahiert die Oberfläche der abgetasteten SDF mit 
 
 | Ausgabename | Beschreibung | Datentyp |
 |-------------|--------------|----------|
-| `mesh` | Das extrahierte Oberflächen-Mesh. | MESH |
+| `Mesh` | Das extrahierte Oberflächen-Mesh. | MESH |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/de.md)
 

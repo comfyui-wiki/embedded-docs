@@ -1,6 +1,6 @@
 # רמיקס וידאו Viggle (שקוף)
 
-הצומת Viggle Video Remix (Transparent) מחליף את האדם הראשי בסרטון עם דמות מתמונה באמצעות Viggle, ומחזיר את הפריימים בתוספת מסכה של הדמות. השתמש ב-Join Image with Alpha וב-Save WEBM כדי לכתוב סרטון שקוף. העלות גדלה בהתאם למשך הפלט.
+הצומת Viggle Video Remix (Transparent) מחליף את האדם הראשי בסרטון עם דמות מתמונה באמצעות Viggle, ומחזיר את הפריימים בתוספת מסכה של הדמות. השתמש ב-Join Image with Alpha וב-Save WEBM כדי לכתוב סרטון שקוף: בחר בקודק vp9 (קודק av1 משמיט את ערוץ האלפא) והגדר fps ל-25 (ברירת המחדל היא 24). העלות גדלה בהתאם למשך הפלט.
 
 ## קלטים
 
@@ -17,8 +17,8 @@
 
 | שם פלט | תיאור | סוג נתונים |
 |-------------|-------------|-----------|
-| `images` | פריימים ב-25 fps. | IMAGE |
-| `mask` | 1 היכן שהרקע נמצא. השתמש ב-Join Image with Alpha וב-Save WEBM לסרטון שקוף; הוסף Invert Mask לפני Image Composite Masked. | MASK |
+| `תמונות` | פריימים ב-25 fps. הגדר את fps ב-Save WEBM ל-25; ברירת המחדל היא 24. | IMAGE |
+| `מסכה` | 1 היכן שהרקע נמצא. השתמש ב-Join Image with Alpha וב-Save WEBM (קודק vp9 בלבד) לסרטון שקוף; הוסף Invert Mask לפני Image Composite Masked. | MASK |
 
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/he.md)
 

@@ -16,9 +16,9 @@ Il nodo Direct3D-V3 Upsample Stage imposta la fase successiva della cascata a pa
 
 | Nome output | Descrizione | Tipo di dati |
 |-------------|-------------|--------------|
-| `positive` | Condizionamento positivo per questa fase. | CONDITIONING |
-| `negative` | Condizionamento negativo per questa fase. | CONDITIONING |
-| `LATENT` | Il latente prodotto per questa fase, da fornire a un sampler o all'Upsample Stage successivo. | LATENT |
+| `positivo` | Condizionamento positivo per questa fase. | CONDITIONING |
+| `negativo` | Condizionamento negativo per questa fase. | CONDITIONING |
+| `LATENT` | Il latente prodotto per questa fase, da fornire a un sampler; il latente campionato va all'Upsample Stage successivo. | LATENT |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/it.md)
 

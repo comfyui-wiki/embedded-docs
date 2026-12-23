@@ -1,6 +1,6 @@
 # Viggle Video Remix (Saydam)
 
-Viggle Video Remix (Transparent) düğümü, Viggle kullanarak bir videodaki ana kişiyi bir görüntüdeki karakterle değiştirir ve kareleri ve karakterin maskesini döndürür. Saydam bir video yazmak için Join Image with Alpha ve Save WEBM kullanın. Maliyet, çıktı süresiyle ölçeklenir.
+Viggle Video Remix (Transparent) düğümü, Viggle kullanarak bir videodaki ana kişiyi bir görüntüdeki karakterle değiştirir ve kareleri ve karakterin maskesini döndürür. Saydam bir video yazmak için Join Image with Alpha ve Save WEBM kullanın: vp9 kodeğini seçin (av1 alfa kanalını yok sayar) ve fps değerini 25 yapın (varsayılan 24'tür). Maliyet, çıktı süresiyle ölçeklenir.
 
 ## Girdiler
 
@@ -17,8 +17,8 @@ Viggle Video Remix (Transparent) düğümü, Viggle kullanarak bir videodaki ana
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
-| `images` | 25 fps'de kareler. | IMAGE |
-| `mask` | Arka planın olduğu yerde 1. Saydam bir video için Join Image with Alpha ve Save WEBM kullanın; Image Composite Masked öncesinde Invert Mask ekleyin. | MASK |
+| `görüntüler` | 25 fps'de kareler. Save WEBM düğümünde fps değerini 25 yapın; varsayılan olarak 24'tür. | IMAGE |
+| `maske` | Arka planın olduğu yerde 1. Saydam bir video için Join Image with Alpha ve Save WEBM (yalnızca vp9 kodeği) kullanın; Image Composite Masked öncesinde Invert Mask ekleyin. | MASK |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/tr.md)
 

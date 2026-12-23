@@ -1,6 +1,6 @@
 # Remix vidéo Viggle (transparent)
 
-Le nœud Viggle Video Remix (Transparent) remplace la personne principale d’une vidéo par un personnage provenant d’une image à l’aide de Viggle, et renvoie les images ainsi qu’un masque du personnage. Utilisez Join Image with Alpha et Save WEBM pour générer une vidéo transparente. Le coût est proportionnel à la durée de sortie.
+Le nœud Viggle Video Remix (Transparent) remplace la personne principale d’une vidéo par un personnage provenant d’une image à l’aide de Viggle, et renvoie les images ainsi qu’un masque du personnage. Utilisez Join Image with Alpha et Save WEBM pour générer une vidéo transparente : choisissez le codec vp9 (av1 ignore le canal alpha) et réglez fps sur 25 (la valeur par défaut est 24). Le coût est proportionnel à la durée de sortie.
 
 ## Entrées
 
@@ -17,8 +17,8 @@ Le nœud Viggle Video Remix (Transparent) remplace la personne principale d’un
 
 | Nom de sortie | Description | Type de données |
 |---------------|-------------|-----------------|
-| `images` | Images à 25 i/s. | IMAGE |
-| `mask` | 1 là où se trouve l’arrière-plan. Utilisez Join Image with Alpha et Save WEBM pour une vidéo transparente ; ajoutez Invert Mask avant Image Composite Masked. | MASK |
+| `images` | Images à 25 i/s. Réglez fps de Save WEBM sur 25 ; la valeur par défaut est 24. | IMAGE |
+| `mask` | 1 là où se trouve l’arrière-plan. Utilisez Join Image with Alpha et Save WEBM (codec vp9 uniquement) pour une vidéo transparente ; ajoutez Invert Mask avant Image Composite Masked. | MASK |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/fr.md)
 

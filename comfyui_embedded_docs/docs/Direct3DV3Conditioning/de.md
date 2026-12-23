@@ -28,9 +28,9 @@ Der Direct3D-V3 Conditioning-Node kodiert die Referenzbilder und voxelisiert das
 
 | Ausgabename | Beschreibung | Datentyp |
 |-------------|--------------|----------|
-| `positive` | Positive Konditionierung mit den kodierten Bildern und der voxelisierten Sparse-Struktur dieser Stufe. | CONDITIONING |
-| `negative` | Negative Konditionierung für diese Stufe. | CONDITIONING |
-| `LATENT` | Das für diese Stufe erzeugte Latent, zur Einspeisung in einen Sampler oder den Upsample Stage-Node. | LATENT |
+| `positiv` | Positive Konditionierung mit den kodierten Bildern und der voxelisierten Sparse-Struktur dieser Stufe. | CONDITIONING |
+| `negativ` | Negative Konditionierung für diese Stufe. | CONDITIONING |
+| `LATENT` | Das für diese Stufe erzeugte Latent, zur Einspeisung in einen Sampler; das gesampelte Latent geht an den Upsample Stage-Node. | LATENT |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/de.md)
 

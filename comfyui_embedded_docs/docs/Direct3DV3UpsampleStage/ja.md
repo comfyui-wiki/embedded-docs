@@ -16,9 +16,9 @@ The Direct3D-V3 Upsample Stage ノードは、前のステージのサンプリ�
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `positive` | このステージのポジティブコンディショニングです。 | CONDITIONING |
-| `negative` | このステージのネガティブコンディショニングです。 | CONDITIONING |
-| `LATENT` | このステージで生成された潜在表現です。サンプラーまたは次の Upsample Stage に供給します。 | LATENT |
+| `ポジティブ` | このステージのポジティブコンディショニングです。 | CONDITIONING |
+| `ネガティブ` | このステージのネガティブコンディショニングです。 | CONDITIONING |
+| `LATENT` | このステージで生成された潜在表現です。サンプラーに渡し、サンプリング後の潜在表現を次の Upsample Stage に供給します。 | LATENT |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/ja.md)
 

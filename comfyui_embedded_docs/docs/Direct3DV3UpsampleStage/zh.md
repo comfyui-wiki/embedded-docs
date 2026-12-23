@@ -16,9 +16,9 @@ Direct3D-V3 Upsample Stage 节点基于上一阶段采样得到的 latent 设置
 
 | 输出名称 | 描述 | 数据类型 |
 |-------------|-------------|-----------|
-| `positive` | 本阶段的正向条件。 | CONDITIONING |
-| `negative` | 本阶段的负向条件。 | CONDITIONING |
-| `LATENT` | 为本阶段生成的 latent，用于提供给采样器或下一个 Upsample Stage。 | LATENT |
+| `正面` | 本阶段的正向条件。 | CONDITIONING |
+| `负面` | 本阶段的负向条件。 | CONDITIONING |
+| `LATENT` | 为本阶段生成的 latent，用于传给采样器；采样后的 latent 传给下一个 Upsample Stage 节点。 | LATENT |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/zh.md)
 

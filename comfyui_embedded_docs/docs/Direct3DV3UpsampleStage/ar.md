@@ -16,9 +16,9 @@
 
 | اسم المخرج | الوصف | نوع البيانات |
 |-------------|-------------|-----------|
-| `positive` | التكييف الإيجابي لهذه المرحلة. | CONDITIONING |
-| `negative` | التكييف السلبي لهذه المرحلة. | CONDITIONING |
-| `LATENT` | الكامن المُنتَج لهذه المرحلة، لتغذية أداة المعاينة (sampler) أو عقدة Upsample Stage التالية. | LATENT |
+| `إيجابي` | التكييف الإيجابي لهذه المرحلة. | CONDITIONING |
+| `سلبي` | التكييف السلبي لهذه المرحلة. | CONDITIONING |
+| `LATENT` | الكامن المُنتَج لهذه المرحلة، لتغذية أداة المعاينة (sampler)؛ والكامن المُعيّن يُمرَّر إلى عقدة Upsample Stage التالية. | LATENT |
 
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/ar.md)
 

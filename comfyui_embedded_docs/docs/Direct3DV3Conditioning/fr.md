@@ -28,9 +28,9 @@ Le nœud Direct3D-V3 Conditioning encode les images de référence et voxélise 
 
 | Nom de sortie | Description | Type de données |
 |---------------|-------------|-----------------|
-| `positive` | Conditionnement positif avec les images encodées et la structure creuse voxelisée de cette étape. | CONDITIONING |
-| `negative` | Conditionnement négatif pour cette étape. | CONDITIONING |
-| `LATENT` | Le latent produit pour cette étape, à fournir à un échantillonneur ou au nœud Upsample Stage. | LATENT |
+| `positif` | Conditionnement positif avec les images encodées et la structure creuse voxelisée de cette étape. | CONDITIONING |
+| `négatif` | Conditionnement négatif pour cette étape. | CONDITIONING |
+| `LATENT` | Le latent produit pour cette étape, à fournir à un échantillonneur ; le latent échantillonné est transmis au nœud Upsample Stage. | LATENT |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/fr.md)
 

@@ -1,6 +1,6 @@
 # Viggle 影片混搭（透明）
 
-Viggle Video Remix (Transparent) 節點會使用 Viggle 將影片中的主要人物替換為圖片中的角色，並回傳影格以及角色的遮罩。使用 Join Image with Alpha 和 Save WEBM 來輸出透明影片。成本會隨輸出時長增加。
+Viggle Video Remix (Transparent) 節點會使用 Viggle 將影片中的主要人物替換為圖片中的角色，並回傳影格以及角色的遮罩。使用 Join Image with Alpha 和 Save WEBM 來輸出透明影片：編解碼器選擇 vp9（av1 會丟棄 Alpha 通道），並將 fps 設為 25（預設為 24）。成本會隨輸出時長增加。
 
 ## 輸入
 
@@ -17,8 +17,8 @@ Viggle Video Remix (Transparent) 節點會使用 Viggle 將影片中的主要人
 
 | 輸出名稱 | 描述 | 資料類型 |
 |-------------|-------------|-----------|
-| `images` | 25 fps 的影格。 | IMAGE |
-| `mask` | 背景處為 1。使用 Join Image with Alpha 和 Save WEBM 製作透明影片；在 Image Composite Masked 之前加入 Invert Mask。 | MASK |
+| `影像` | 25 fps 的影格。請將 Save WEBM 的 fps 設為 25；其預設為 24。 | IMAGE |
+| `遮罩` | 背景處為 1。使用 Join Image with Alpha 和 Save WEBM（僅限 vp9 編解碼器）製作透明影片；在 Image Composite Masked 之前加入 Invert Mask。 | MASK |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/zh-TW.md)
 

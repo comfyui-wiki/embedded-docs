@@ -30,7 +30,7 @@ The Direct3D-V3 Conditioning node encodes the reference images and voxelizes the
 |-------------|-------------|-----------|
 | `positive` | Positive conditioning with the encoded images and the voxelized sparse structure of this stage. | CONDITIONING |
 | `negative` | Negative conditioning for this stage. | CONDITIONING |
-| `LATENT` | The latent produced for this stage, to feed a sampler or the Upsample Stage node. | LATENT |
+| `LATENT` | The latent produced for this stage, to feed a sampler; the sampled latent goes to the Upsample Stage node. | LATENT |
 
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/en.md)
 

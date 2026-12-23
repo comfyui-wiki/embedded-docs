@@ -16,9 +16,9 @@ O nó Direct3D-V3 Upsample Stage configura o próximo estágio da cascata a part
 
 | Nome da Saída | Descrição | Tipo de Dados |
 |---------------|-----------|---------------|
-| `positive` | Condicionamento positivo para este estágio. | CONDITIONING |
-| `negative` | Condicionamento negativo para este estágio. | CONDITIONING |
-| `LATENT` | O latente produzido para este estágio, para alimentar um amostrador ou o próximo estágio Upsample. | LATENT |
+| `positivo` | Condicionamento positivo para este estágio. | CONDITIONING |
+| `negativo` | Condicionamento negativo para este estágio. | CONDITIONING |
+| `LATENT` | O latente produzido para este estágio, para alimentar um amostrador; o latente amostrado vai para o próximo estágio Upsample. | LATENT |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/pt-BR.md)
 

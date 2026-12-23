@@ -28,9 +28,9 @@ Direct3D-V3 Conditioning düğümü, referans görüntüleri kodlar ve mesh'i il
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
-| `positive` | Bu aşamanın kodlanmış görüntüleri ve vokselleştirilmiş seyrek yapısıyla pozitif koşullandırma. | CONDITIONING |
-| `negative` | Bu aşama için negatif koşullandırma. | CONDITIONING |
-| `LATENT` | Bu aşama için üretilen latent; bir örnekleyiciye veya Upsample Stage düğümüne beslemek için. | LATENT |
+| `pozitif` | Bu aşamanın kodlanmış görüntüleri ve vokselleştirilmiş seyrek yapısıyla pozitif koşullandırma. | CONDITIONING |
+| `negatif` | Bu aşama için negatif koşullandırma. | CONDITIONING |
+| `LATENT` | Bu aşama için üretilen latent; bir örnekleyiciye beslenir, örneklenen latent Upsample Stage düğümüne aktarılır. | LATENT |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/tr.md)
 

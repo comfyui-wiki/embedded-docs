@@ -14,7 +14,7 @@ O nó Direct3D-V3 Decode extrai a superfície do SDF amostrado com Surface Nets,
 
 | Nome da Saída | Descrição | Tipo de Dados |
 |-------------|-------------|-----------|
-| `mesh` | A malha de superfície extraída. | MESH |
+| `malha` | A malha de superfície extraída. | MESH |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/pt-BR.md)
 

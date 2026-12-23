@@ -14,7 +14,7 @@ El nodo Direct3D-V3 Decode extrae la superficie del SDF muestreado con Surface N
 
 | Nombre de salida | Descripción | Tipo de datos |
 |-------------|-------------|---------------|
-| `mesh` | La malla de superficie extraída. | MESH |
+| `malla` | La malla de superficie extraída. | MESH |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/es.md)
 

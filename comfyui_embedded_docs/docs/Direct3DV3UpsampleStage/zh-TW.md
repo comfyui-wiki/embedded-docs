@@ -16,9 +16,9 @@ Direct3D-V3 Upsample Stage 節點會從上一階段取樣的潛在變數設定�
 
 | 輸出名稱 | 描述 | 資料類型 |
 |-------------|-------------|-----------|
-| `positive` | 此階段的正向條件。 | CONDITIONING |
-| `negative` | 此階段的負向條件。 | CONDITIONING |
-| `LATENT` | 為此階段產生的潛在變數，可饋入取樣器或下一個 Upsample Stage。 | LATENT |
+| `正向` | 此階段的正向條件。 | CONDITIONING |
+| `負向` | 此階段的負向條件。 | CONDITIONING |
+| `LATENT` | 為此階段產生的潛在變數，用於饋入取樣器；取樣後的潛在變數傳給下一個 Upsample Stage 節點。 | LATENT |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/zh-TW.md)
 

@@ -14,7 +14,7 @@ Le nœud Direct3D-V3 Decode extrait la surface du SDF échantillonné avec Surfa
 
 | Nom de sortie | Description | Type de données |
 |---------------|-------------|-----------------|
-| `mesh` | Le maillage de surface extrait. | MESH |
+| `maillage` | Le maillage de surface extrait. | MESH |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/fr.md)
 

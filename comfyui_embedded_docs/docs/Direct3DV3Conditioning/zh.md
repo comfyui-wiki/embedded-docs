@@ -28,9 +28,9 @@ Direct3D-V3 Conditioning 节点对参考图像进行编码，并将网格体素�
 
 | 输出名称 | 描述 | 数据类型 |
 |-------------|-------------|-----------|
-| `positive` | 包含编码图像和此阶段体素化稀疏结构的正向条件。 | CONDITIONING |
-| `negative` | 此阶段的负向条件。 | CONDITIONING |
-| `LATENT` | 为此阶段生成的潜空间，用于输入采样器或 Upsample Stage 节点。 | LATENT |
+| `正向` | 包含编码图像和此阶段体素化稀疏结构的正向条件。 | CONDITIONING |
+| `负向` | 此阶段的负向条件。 | CONDITIONING |
+| `LATENT` | 为此阶段生成的潜空间，用于输入采样器；采样后的潜空间传给 Upsample Stage 节点。 | LATENT |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/zh.md)
 

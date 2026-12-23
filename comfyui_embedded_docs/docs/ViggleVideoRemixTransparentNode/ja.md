@@ -1,6 +1,6 @@
 # Viggle 動画リミックス（透明）
 
-The Viggle Video Remix (Transparent) ノードは、Viggle を使用して動画内のメイン人物を画像のキャラクターに置き換え、フレームとキャラクターのマスクを返します。透明な動画を作成するには、Join Image with Alpha と Save WEBM を使用してください。コストは出力時間に比例して増加します。
+The Viggle Video Remix (Transparent) ノードは、Viggle を使用して動画内のメイン人物を画像のキャラクターに置き換え、フレームとキャラクターのマスクを返します。透明な動画を作成するには、Join Image with Alpha と Save WEBM を使用してください。コーデックには vp9 を選び（av1 はアルファチャンネルを破棄します）、fps は 25 に設定してください（既定値は 24 です）。コストは出力時間に比例して増加します。
 
 ## 入力
 
@@ -17,8 +17,8 @@ The Viggle Video Remix (Transparent) ノードは、Viggle を使用して動画
 
 | 出力名 | 説明 | データ型 |
 |-------------|-------------|-----------|
-| `images` | 25 fps のフレーム。 | IMAGE |
-| `mask` | 背景の部分が 1 です。透明な動画には Join Image with Alpha と Save WEBM を使用してください。Image Composite Masked の前に Invert Mask を追加してください。 | MASK |
+| `画像` | 25 fps のフレームです。Save WEBM の fps は 25 に設定してください（既定値は 24 です）。 | IMAGE |
+| `mask` | 背景の部分が 1 です。透明な動画には Join Image with Alpha と Save WEBM（vp9 コーデックのみ）を使用してください。Image Composite Masked の前に Invert Mask を追加してください。 | MASK |
 
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/ja.md)
 

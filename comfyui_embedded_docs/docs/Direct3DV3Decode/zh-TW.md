@@ -14,7 +14,7 @@ Direct3D-V3 Decode 節點會使用 Surface Nets，在輸入網格的框架中擷
 
 | 輸出名稱 | 描述 | 資料類型 |
 |-------------|-------------|-----------|
-| `mesh` | 擷取出的表面網格。 | MESH |
+| `網格` | 擷取出的表面網格。 | MESH |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/zh-TW.md)
 

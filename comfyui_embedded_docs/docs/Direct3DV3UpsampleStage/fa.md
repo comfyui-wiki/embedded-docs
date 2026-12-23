@@ -16,9 +16,9 @@
 
 | نام خروجی | توضیحات | نوع داده |
 |-------------|-------------|-----------|
-| `positive` | شرطی‌سازی مثبت برای این مرحله. | CONDITIONING |
-| `negative` | شرطی‌سازی منفی برای این مرحله. | CONDITIONING |
-| `LATENT` | لاتنت تولیدشده برای این مرحله، برای تغذیهٔ سمپلر یا Upsample Stage بعدی. | LATENT |
+| `مثبت` | شرطی‌سازی مثبت برای این مرحله. | CONDITIONING |
+| `منفی` | شرطی‌سازی منفی برای این مرحله. | CONDITIONING |
+| `LATENT` | لاتنت تولیدشده برای این مرحله، برای تغذیهٔ سمپلر؛ لاتنت سمپل‌شده به Upsample Stage بعدی می‌رود. | LATENT |
 
 > این مستند با هوش مصنوعی تهیه شده است. اگر خطایی دیدید یا پیشنهادی برای بهبود دارید، خوشحال می‌شویم مشارکت کنید! [ویرایش در GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/fa.md)
 

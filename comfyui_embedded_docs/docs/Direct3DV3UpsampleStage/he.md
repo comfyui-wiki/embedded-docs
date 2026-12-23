@@ -16,9 +16,9 @@
 
 | שם פלט | תיאור | סוג נתונים |
 |-------------|-------------|-----------|
-| `positive` | התניה חיובית לשלב זה. | CONDITIONING |
-| `negative` | התניה שלילית לשלב זה. | CONDITIONING |
-| `LATENT` | הלטנט שהופק לשלב זה, להזנה לסמפלר או ל-Upsample Stage הבא. | LATENT |
+| `חיובי` | התניה חיובית לשלב זה. | CONDITIONING |
+| `שלילי` | התניה שלילית לשלב זה. | CONDITIONING |
+| `LATENT` | הלטנט שהופק לשלב זה, להזנה לסמפלר; הלטנט לאחר הסמפל מועבר ל-Upsample Stage הבא. | LATENT |
 
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/he.md)
 

@@ -16,9 +16,9 @@ El nodo Direct3D-V3 Upsample Stage configura la siguiente etapa de la cascada a 
 
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
-| `positive` | Condicionante positiva para esta etapa. | CONDITIONING |
-| `negative` | Condicionante negativa para esta etapa. | CONDITIONING |
-| `LATENT` | El latente producido para esta etapa, para alimentar a un muestreador o al siguiente Upsample Stage. | LATENT |
+| `positivo` | Condicionante positiva para esta etapa. | CONDITIONING |
+| `negativo` | Condicionante negativa para esta etapa. | CONDITIONING |
+| `LATENT` | El latente producido para esta etapa, para alimentar a un muestreador; el latente muestreado pasa al siguiente Upsample Stage. | LATENT |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/es.md)
 

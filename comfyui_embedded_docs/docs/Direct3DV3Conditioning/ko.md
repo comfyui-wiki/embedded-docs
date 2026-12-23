@@ -28,9 +28,9 @@ Direct3D-V3 Conditioning 노드는 참조 이미지를 인코딩하고 메시를
 
 | 출력 이름 | 설명 | 데이터 타입 |
 |-------------|-------------|-----------|
-| `positive` | 인코딩된 이미지와 이 단계의 복셀화된 희소 구조가 포함된 포지티브 컨디셔닝입니다. | CONDITIONING |
-| `negative` | 이 단계용 네거티브 컨디셔닝입니다. | CONDITIONING |
-| `LATENT` | 이 단계에서 생성된 잠재값으로, 샘플러 또는 Upsample Stage 노드에 전달합니다. | LATENT |
+| `긍정` | 인코딩된 이미지와 이 단계의 복셀화된 희소 구조가 포함된 포지티브 컨디셔닝입니다. | CONDITIONING |
+| `부정` | 이 단계용 네거티브 컨디셔닝입니다. | CONDITIONING |
+| `LATENT` | 이 단계에서 생성된 잠재값으로, 샘플러에 전달합니다. 샘플링된 잠재값은 Upsample Stage 노드로 전달합니다. | LATENT |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/ko.md)
 

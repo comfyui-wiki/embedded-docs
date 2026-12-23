@@ -14,7 +14,7 @@ Direct3D-V3 Decode 节点使用 Surface Nets 在输入网格的坐标系中提�
 
 | 输出名称 | 描述 | 数据类型 |
 |-------------|-------------|-----------|
-| `mesh` | 提取出的表面网格。 | MESH |
+| `网格` | 提取出的表面网格。 | MESH |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Decode/zh.md)
 

@@ -1,6 +1,6 @@
 # Viggle Video Remix (Transparente)
 
-El nodo Viggle Video Remix (Transparent) reemplaza a la persona principal de un video por un personaje de una imagen usando Viggle, y devuelve los fotogramas junto con una máscara del personaje. Use Join Image with Alpha y Save WEBM para escribir un video transparente. El costo escala con la duración de salida.
+El nodo Viggle Video Remix (Transparent) reemplaza a la persona principal de un video por un personaje de una imagen usando Viggle, y devuelve los fotogramas junto con una máscara del personaje. Use Join Image with Alpha y Save WEBM para escribir un video transparente: elija el códec vp9 (av1 descarta el canal alfa) y ajuste fps a 25 (el valor predeterminado es 24). El costo escala con la duración de salida.
 
 ## Entradas
 
@@ -17,8 +17,8 @@ El nodo Viggle Video Remix (Transparent) reemplaza a la persona principal de un 
 
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
-| `images` | Fotogramas a 25 fps. | IMAGE |
-| `mask` | 1 donde está el fondo. Use Join Image with Alpha y Save WEBM para un video transparente; agregue Invert Mask antes de Image Composite Masked. | MASK |
+| `imágenes` | Fotogramas a 25 fps. Ajuste fps de Save WEBM a 25; el valor predeterminado es 24. | IMAGE |
+| `máscara` | 1 donde está el fondo. Use Join Image with Alpha y Save WEBM (solo códec vp9) para un video transparente; agregue Invert Mask antes de Image Composite Masked. | MASK |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/es.md)
 

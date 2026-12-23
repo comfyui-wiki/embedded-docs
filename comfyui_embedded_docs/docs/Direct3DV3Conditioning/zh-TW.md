@@ -28,9 +28,9 @@ Direct3D-V3 Conditioning 節點會編碼參考影像，並將網格體素化為�
 
 | 輸出名稱 | 描述 | 資料類型 |
 |-------------|-------------|-----------|
-| `positive` | 包含編碼影像與此階段體素化稀疏結構的正向條件。 | CONDITIONING |
-| `negative` | 此階段的負向條件。 | CONDITIONING |
-| `LATENT` | 為此階段產生的潛在表示，可饋入取樣器或 Upsample Stage 節點。 | LATENT |
+| `正向` | 包含編碼影像與此階段體素化稀疏結構的正向條件。 | CONDITIONING |
+| `負向` | 此階段的負向條件。 | CONDITIONING |
+| `LATENT` | 為此階段產生的潛在表示，用於饋入取樣器；取樣後的潛在表示傳給 Upsample Stage 節點。 | LATENT |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/zh-TW.md)
 

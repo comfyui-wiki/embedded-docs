@@ -28,9 +28,9 @@ Il nodo Direct3D-V3 Conditioning codifica le immagini di riferimento e voxelizza
 
 | Nome output | Descrizione | Tipo di dato |
 |-------------|-------------|--------------|
-| `positive` | Condizionamento positivo con le immagini codificate e la struttura sparsa voxelizzata di questo stadio. | CONDITIONING |
-| `negative` | Condizionamento negativo per questo stadio. | CONDITIONING |
-| `LATENT` | Il latente prodotto per questo stadio, da fornire a un sampler o al nodo Upsample Stage. | LATENT |
+| `positivo` | Condizionamento positivo con le immagini codificate e la struttura sparsa voxelizzata di questo stadio. | CONDITIONING |
+| `negativo` | Condizionamento negativo per questo stadio. | CONDITIONING |
+| `LATENT` | Il latente prodotto per questo stadio, da fornire a un sampler; il latente campionato va al nodo Upsample Stage. | LATENT |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/it.md)
 

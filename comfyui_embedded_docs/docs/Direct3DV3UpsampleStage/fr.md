@@ -16,9 +16,9 @@ Le nœud Direct3D-V3 Upsample Stage configure l’étape suivante de la cascade 
 
 | Nom de sortie | Description | Type de données |
 |---------------|-------------|-----------------|
-| `positive` | Conditionnement positif pour cette étape. | CONDITIONING |
-| `negative` | Conditionnement négatif pour cette étape. | CONDITIONING |
-| `LATENT` | Le latent produit pour cette étape, à fournir à un échantillonneur ou à l’Upsample Stage suivant. | LATENT |
+| `positif` | Conditionnement positif pour cette étape. | CONDITIONING |
+| `négatif` | Conditionnement négatif pour cette étape. | CONDITIONING |
+| `LATENT` | Le latent produit pour cette étape, à fournir à un échantillonneur ; le latent échantillonné est transmis à l’Upsample Stage suivant. | LATENT |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/fr.md)
 

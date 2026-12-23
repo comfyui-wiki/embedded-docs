@@ -16,9 +16,9 @@ Direct3D-V3 Upsample Stage düğümü, kaskadın bir sonraki aşamasını öncek
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-----------|
-| `positive` | Bu aşama için pozitif koşullandırma. | CONDITIONING |
-| `negative` | Bu aşama için negatif koşullandırma. | CONDITIONING |
-| `LATENT` | Bu aşama için üretilen latent; bir örnekleyiciye veya sonraki Upsample Stage'e beslenmek üzere. | LATENT |
+| `pozitif` | Bu aşama için pozitif koşullandırma. | CONDITIONING |
+| `negatif` | Bu aşama için negatif koşullandırma. | CONDITIONING |
+| `LATENT` | Bu aşama için üretilen latent; bir örnekleyiciye beslenir, örneklenen latent sonraki Upsample Stage'e aktarılır. | LATENT |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/tr.md)
 

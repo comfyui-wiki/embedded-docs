@@ -28,9 +28,9 @@ O nó Direct3D-V3 Conditioning codifica as imagens de referência e voxeliza a m
 
 | Nome de Saída | Descrição | Tipo de Dados |
 |-------------|-------------|-----------|
-| `positive` | Condicionamento positivo com as imagens codificadas e a estrutura esparsa voxelizada deste estágio. | CONDITIONING |
-| `negative` | Condicionamento negativo para este estágio. | CONDITIONING |
-| `LATENT` | O latente produzido para este estágio, para alimentar um sampler ou o nó Upsample Stage. | LATENT |
+| `positivo` | Condicionamento positivo com as imagens codificadas e a estrutura esparsa voxelizada deste estágio. | CONDITIONING |
+| `negativo` | Condicionamento negativo para este estágio. | CONDITIONING |
+| `LATENT` | O latente produzido para este estágio, para alimentar um sampler; o latente amostrado vai para o nó Upsample Stage. | LATENT |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3Conditioning/pt-BR.md)
 

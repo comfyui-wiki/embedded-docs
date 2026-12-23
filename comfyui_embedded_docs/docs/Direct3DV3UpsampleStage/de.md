@@ -16,9 +16,9 @@ Der Node Direct3D-V3 Upsample Stage richtet die nächste Stufe der Kaskade aus d
 
 | Ausgabenname | Beschreibung | Datentyp |
 |-------------|-------------|-----------|
-| `positive` | Positive Konditionierung für diese Stufe. | CONDITIONING |
-| `negative` | Negative Konditionierung für diese Stufe. | CONDITIONING |
-| `LATENT` | Das für diese Stufe erzeugte Latent, das an einen Sampler oder die nächste Upsample Stage weitergegeben wird. | LATENT |
+| `positiv` | Positive Konditionierung für diese Stufe. | CONDITIONING |
+| `negativ` | Negative Konditionierung für diese Stufe. | CONDITIONING |
+| `LATENT` | Das für diese Stufe erzeugte Latent, zur Einspeisung in einen Sampler; das gesampelte Latent geht an die nächste Upsample Stage. | LATENT |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/de.md)
 

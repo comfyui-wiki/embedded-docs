@@ -1,6 +1,6 @@
 # Viggle 동영상 리믹스(투명)
 
-Viggle Video Remix (Transparent) 노드는 Viggle을 사용하여 동영상의 주요 인물을 이미지 속 캐릭터로 교체하고, 프레임과 캐릭터 마스크를 반환합니다. 투명 동영상을 만들려면 Join Image with Alpha와 Save WEBM을 사용하세요. 비용은 출력 길이에 비례합니다.
+Viggle Video Remix (Transparent) 노드는 Viggle을 사용하여 동영상의 주요 인물을 이미지 속 캐릭터로 교체하고, 프레임과 캐릭터 마스크를 반환합니다. 투명 동영상을 만들려면 Join Image with Alpha와 Save WEBM을 사용하세요. 코덱은 vp9을 선택하고(av1은 알파 채널을 버립니다), fps는 25로 설정하세요(기본값은 24입니다). 비용은 출력 길이에 비례합니다.
 
 ## 입력
 
@@ -17,8 +17,8 @@ Viggle Video Remix (Transparent) 노드는 Viggle을 사용하여 동영상의 �
 
 | 출력 이름 | 설명 | 데이터 타입 |
 |-------------|-------------|-----------|
-| `images` | 25 fps의 프레임입니다. | IMAGE |
-| `mask` | 배경인 위치에서 1입니다. 투명 동영상을 만들려면 Join Image with Alpha와 Save WEBM을 사용하세요. Image Composite Masked 앞에는 Invert Mask를 추가하세요. | MASK |
+| `이미지` | 25 fps의 프레임입니다. Save WEBM의 fps를 25로 설정하세요. 기본값은 24입니다. | IMAGE |
+| `mask` | 배경인 위치에서 1입니다. 투명 동영상을 만들려면 Join Image with Alpha와 Save WEBM(vp9 코덱 전용)을 사용하세요. Image Composite Masked 앞에는 Invert Mask를 추가하세요. | MASK |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ViggleVideoRemixTransparentNode/ko.md)
 

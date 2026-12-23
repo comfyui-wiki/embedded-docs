@@ -16,9 +16,9 @@ Direct3D-V3 Upsample Stage 노드는 이전 단계에서 샘플링된 잠재로�
 
 | 출력 이름 | 설명 | 데이터 유형 |
 |-------------|-------------|-----------|
-| `positive` | 이 단계의 긍정 조건입니다. | CONDITIONING |
-| `negative` | 이 단계의 부정 조건입니다. | CONDITIONING |
-| `LATENT` | 이 단계에서 생성된 잠재로, 샘플러 또는 다음 Upsample Stage에 전달합니다. | LATENT |
+| `긍정` | 이 단계의 긍정 조건입니다. | CONDITIONING |
+| `부정` | 이 단계의 부정 조건입니다. | CONDITIONING |
+| `LATENT` | 이 단계에서 생성된 잠재로, 샘플러에 전달합니다. 샘플링된 잠재는 다음 Upsample Stage에 전달합니다. | LATENT |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Direct3DV3UpsampleStage/ko.md)
 
