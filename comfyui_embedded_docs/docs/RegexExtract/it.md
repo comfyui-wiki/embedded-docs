@@ -21,7 +21,7 @@ Il nodo RegexExtract cerca pattern nel testo utilizzando espressioni regolari. P
 | Nome output | Descrizione | Tipo di dato |
 | --- | --- | --- |
 | `output` | Il testo estratto in base alla modalità e ai parametri selezionati | STRING |
-| `matches` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. | STRING |
+| `corrispondenze` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. | STRING |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/it.md)
 

@@ -20,7 +20,7 @@ Nota: La regione di ritaglio è centrata sul riquadro di delimitazione della mas
 
 | Nome output | Descrizione | Tipo di dato |
 |-------------|-------------|-------------|
-| `images` | Le immagini composite ritagliate (soggetto mascherato sul colore di sfondo scelto), ridimensionate a `width` x `height`. La dimensione del batch corrisponde a quella del batch delle immagini di input. | IMAGE |
+| `immagini` | Le immagini composite ritagliate (soggetto mascherato sul colore di sfondo scelto), ridimensionate a `width` x `height`. La dimensione del batch corrisponde a quella del batch delle immagini di input. | IMAGE |
 | `masks` | La maschera ritagliata del soggetto, ridimensionata a `width` x `height` e allineata alle immagini di output. La dimensione del batch corrisponde a quella del batch delle immagini di input. | MASK |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageCropToMask/it.md)

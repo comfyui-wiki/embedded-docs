@@ -20,9 +20,9 @@ El latente vacío de salida se dimensiona según la primera imagen de referencia
 
 | Nombre de salida | Descripción | Tipo de datos |
 | --- | --- | --- |
-| `positive` | Condicionamiento codificado para el prompt, que transporta los latentes de referencia cuando hay un VAE conectado. | CONDITIONING |
-| `negative` | Condicionamiento codificado para el prompt negativo, con los mismos latentes de referencia. | CONDITIONING |
-| `latent` | Latente vacío según el tamaño de la primera imagen de referencia, o 1024 x 1024 cuando no hay ninguna imagen de referencia conectada. | LATENT |
+| `positivo` | Condicionamiento codificado para el prompt, que transporta los latentes de referencia cuando hay un VAE conectado. | CONDITIONING |
+| `negativo` | Condicionamiento codificado para el prompt negativo, con los mismos latentes de referencia. | CONDITIONING |
+| `latente` | Latente vacío según el tamaño de la primera imagen de referencia, o 1024 x 1024 cuando no hay ninguna imagen de referencia conectada. | LATENT |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TextEncodeQwenImage21/es.md)
 

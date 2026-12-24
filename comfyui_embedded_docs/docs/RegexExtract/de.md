@@ -21,7 +21,7 @@ Der RegexExtract-Node durchsucht Text mithilfe regulärer Ausdrücke nach Muster
 | Ausgabenname | Beschreibung | Datentyp |
 | --- | --- | --- |
 | `output` | Der extrahierte Text basierend auf dem ausgewählten Modus und den Parametern | STRING |
-| `matches` | Jeder extrahierte Wert als Liste, mit einem Eintrag pro Übereinstimmung oder pro ausgewählter Capture-Gruppe in den Gruppenmodi. | STRING |
+| `Übereinstimmungen` | Jeder extrahierte Wert als Liste, mit einem Eintrag pro Übereinstimmung oder pro ausgewählter Capture-Gruppe in den Gruppenmodi. | STRING |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/de.md)
 

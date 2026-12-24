@@ -21,7 +21,7 @@ Le nœud RegexExtract recherche des motifs dans un texte à l'aide d'expressions
 | Nom de sortie | Description | Type de données |
 | --- | --- | --- |
 | `output` | Texte extrait selon le mode et les paramètres sélectionnés | STRING |
-| `matches` | Chaque valeur extraite sous forme de liste, avec une entrée par correspondance, ou par groupe de capture sélectionné dans les modes de groupe. | STRING |
+| `correspondances` | Chaque valeur extraite sous forme de liste, avec une entrée par correspondance, ou par groupe de capture sélectionné dans les modes de groupe. | STRING |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/fr.md)
 

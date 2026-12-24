@@ -21,7 +21,7 @@ RegexExtract 節點使用正規表示式在文字中搜尋模式。它可以尋�
 | 輸出名稱 | 描述 | 資料類型 |
 | --- | --- | --- |
 | `output` | 根據所選模式與參數擷取出的文字 | STRING |
-| `matches` | 每個擷取出的值組成的清單，每個相符結果一項；在群組模式下，則是每個所選擷取群組一項。 | STRING |
+| `相符項` | 每個擷取出的值組成的清單，每個相符結果一項；在群組模式下，則是每個所選擷取群組一項。 | STRING |
 
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/zh-TW.md)
 

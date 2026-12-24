@@ -21,7 +21,7 @@ RegexExtract 节点使用正则表达式在文本中搜索模式。它可以查�
 | 输出名 | 描述 | 数据类型 |
 | --- | --- | --- |
 | `output` | 根据所选模式和参数提取的文本 | STRING |
-| `matches` | 每个提取值组成的列表，每个匹配项或分组模式中每个选定的捕获组对应一个条目。 | STRING |
+| `匹配项` | 每个提取值组成的列表，每个匹配项或分组模式中每个选定的捕获组对应一个条目。 | STRING |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/zh.md)
 

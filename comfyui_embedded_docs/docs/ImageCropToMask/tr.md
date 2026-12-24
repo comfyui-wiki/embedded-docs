@@ -20,7 +20,7 @@ Not: Kırpma bölgesi maskenin sınırlayıcı kutusunda ortalanır ve en boy or
 
 | Çıktı Adı | Açıklama | Veri Türü |
 |-------------|-------------|-------------|
-| `images` | Kırpılmış birleşik görüntüler (seçilen arka plan rengi üzerinde maskelenmiş özne), `width` x `height` boyutlarına yeniden boyutlandırılır. Toplu iş boyutu giriş görüntü toplu iş boyutuyla eşleşir. | IMAGE |
+| `görüntüler` | Kırpılmış birleşik görüntüler (seçilen arka plan rengi üzerinde maskelenmiş özne), `width` x `height` boyutlarına yeniden boyutlandırılır. Toplu iş boyutu giriş görüntü toplu iş boyutuyla eşleşir. | IMAGE |
 | `masks` | Öznenin kırpılmış maskesi, `width` x `height` boyutlarına yeniden boyutlandırılır ve çıktı görüntüleriyle hizalanır. Toplu iş boyutu giriş görüntü toplu iş boyutuyla eşleşir. | MASK |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageCropToMask/tr.md)

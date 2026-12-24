@@ -20,7 +20,7 @@ Nota: La región de recorte está centrada en el cuadro delimitador de la másca
 
 | Nombre de salida | Descripción | Tipo de datos |
 |------------------|-------------|---------------|
-| `images` | Las imágenes compuestas recortadas (sujeto enmascarado sobre el color de fondo elegido), redimensionadas a `width` x `height`. El tamaño del lote coincide con el lote de imágenes de entrada. | IMAGE |
+| `imágenes` | Las imágenes compuestas recortadas (sujeto enmascarado sobre el color de fondo elegido), redimensionadas a `width` x `height`. El tamaño del lote coincide con el lote de imágenes de entrada. | IMAGE |
 | `masks` | La máscara recortada del sujeto, redimensionada a `width` x `height` y alineada con las imágenes de salida. El tamaño del lote coincide con el lote de imágenes de entrada. | MASK |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageCropToMask/es.md)

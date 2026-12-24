@@ -20,8 +20,8 @@ Das ausgegebene leere Latent hat die Größe des ersten verbundenen Referenzbild
 
 | Ausgabename | Beschreibung | Datentyp |
 | --- | --- | --- |
-| `positive` | Kodierte Konditionierung für den Prompt, die bei verbundener VAE die Referenz-Latents trägt. | CONDITIONING |
-| `negative` | Kodierte Konditionierung für den negativen Prompt mit denselben Referenz-Latents. | CONDITIONING |
+| `Positiv` | Kodierte Konditionierung für den Prompt, die bei verbundener VAE die Referenz-Latents trägt. | CONDITIONING |
+| `Negativ` | Kodierte Konditionierung für den negativen Prompt mit denselben Referenz-Latents. | CONDITIONING |
 | `latent` | Leeres Latent in der Größe des ersten Referenzbilds oder 1024 x 1024, wenn kein Referenzbild verbunden ist. | LATENT |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TextEncodeQwenImage21/de.md)

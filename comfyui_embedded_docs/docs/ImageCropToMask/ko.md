@@ -20,7 +20,7 @@
 
 | 출력 이름 | 설명 | 데이터 타입 |
 |-------------|-------------|-----------|
-| `images` | 크롭된 합성 이미지(선택한 배경색 위에 마스크가 적용된 피사체)이며, `width` x `height`로 리사이즈됩니다. 배치 크기는 입력 이미지 배치와 일치합니다. | IMAGE |
+| `이미지` | 크롭된 합성 이미지(선택한 배경색 위에 마스크가 적용된 피사체)이며, `width` x `height`로 리사이즈됩니다. 배치 크기는 입력 이미지 배치와 일치합니다. | IMAGE |
 | `masks` | 크롭된 피사체 마스크이며, `width` x `height`로 리사이즈되고 출력 이미지와 정렬됩니다. 배치 크기는 입력 이미지 배치와 일치합니다. | MASK |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageCropToMask/ko.md)

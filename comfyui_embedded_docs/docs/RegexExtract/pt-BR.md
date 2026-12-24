@@ -21,7 +21,7 @@ O nó RegexExtract pesquisa padrões em texto usando expressões regulares. Ele 
 | Nome da Saída | Descrição | Tipo de Dados |
 | --- | --- | --- |
 | `output` | O texto extraído com base no modo e nos parâmetros selecionados | STRING |
-| `matches` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. | STRING |
+| `correspondências` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. | STRING |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/pt-BR.md)
 

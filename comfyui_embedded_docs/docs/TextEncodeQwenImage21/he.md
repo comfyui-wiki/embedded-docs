@@ -20,8 +20,8 @@
 
 | שם פלט | תיאור | סוג נתונים |
 | --- | --- | --- |
-| `positive` | התניה מקודדת עבור הפרומפט, הנושאת את latents העזר כאשר מחובר VAE. | CONDITIONING |
-| `negative` | התניה מקודדת עבור הפרומפט השלילי, עם אותם latents של עזר. | CONDITIONING |
+| `חיובי` | התניה מקודדת עבור הפרומפט, הנושאת את latents העזר כאשר מחובר VAE. | CONDITIONING |
+| `שלילי` | התניה מקודדת עבור הפרומפט השלילי, עם אותם latents של עזר. | CONDITIONING |
 | `latent` | latent ריק בגודל תמונת העזר הראשונה, או 1024 x 1024 כאשר לא מחוברת תמונת עזר. | LATENT |
 
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TextEncodeQwenImage21/he.md)

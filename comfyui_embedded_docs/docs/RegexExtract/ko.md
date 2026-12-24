@@ -21,7 +21,7 @@ The RegexExtract 노드는 정규식을 사용하여 텍스트에서 패턴을 �
 | 출력 이름 | 설명 | 데이터 타입 |
 | --- | --- | --- |
 | `output` | 선택한 모드와 매개변수에 따라 추출된 텍스트 | STRING |
-| `matches` | 추출된 모든 값을 목록으로 제공하며, 각 일치 항목당 하나의 항목 또는 그룹 모드에서는 선택된 캡처 그룹당 하나의 항목이 포함됩니다. | STRING |
+| `일치 항목` | 추출된 모든 값을 목록으로 제공하며, 각 일치 항목당 하나의 항목 또는 그룹 모드에서는 선택된 캡처 그룹당 하나의 항목이 포함됩니다. | STRING |
 
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/ko.md)
 

@@ -20,7 +20,7 @@
 
 | 输出名称 | 描述 | 数据类型 |
 |-------------|-------------|-----------|
-| `images` | 裁剪后的合成图像（掩码主体位于所选背景颜色之上），调整大小为 `width` x `height`。批次大小与输入图像批次匹配。 | IMAGE |
+| `图像` | 裁剪后的合成图像（掩码主体位于所选背景颜色之上），调整大小为 `width` x `height`。批次大小与输入图像批次匹配。 | IMAGE |
 | `masks` | 裁剪后的主体掩码，调整大小为 `width` x `height` 并与输出图像对齐。批次大小与输入图像批次匹配。 | MASK |
 
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageCropToMask/zh.md)
