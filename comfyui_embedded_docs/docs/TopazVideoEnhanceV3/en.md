@@ -52,7 +52,7 @@ The sections below list the sub-parameters shown for each non-disabled option.
 - `"Starlight Fast 3"` and `"Astra 2"` do not support HDR videos. Use `"Starlight 2.7"` or connect an SDR video.
 - `"Starlight 2.7"` at `"4K (2160p)"` is limited to 2000 input frames.
 - `"Astra 2"` is limited to 1500 input frames and its `prompt` accepts at most 2000 characters.
-- `"FullHD (1080p)"` targets a maximum side of 1920 pixels and `"4K (2160p)"` a maximum side of 3840 pixels. The output keeps the input aspect ratio, is scaled to fit that target, and its width and height are rounded to even numbers.
+- `"FullHD (1080p)"` limits the short side of the output to 1080 pixels and the long side to 1920 pixels, while `"4K (2160p)"` limits them to 2160 and 3840 pixels. The output keeps the input aspect ratio, is scaled to fit within those limits, and its width and height are rounded to even numbers.
 - Several parameters (`sharp`, `realism`, `interpolation_slowmo`, `interpolation_duplicate`, `interpolation_duplicate_threshold`) are marked as advanced in the UI and may be hidden by default.
 
 ## Outputs

@@ -18,20 +18,20 @@ Die folgenden Abschnitte listen die Unterparameter auf, die für jede nicht deak
 
 | Parameter | Beschreibung | Datentyp | Erforderlich | Bereich |
 |-----------|--------------|----------|--------------|---------|
-| `upscaler_resolution` | Zielausflösung des Hochskalierens. 4K ist auf 2000 Eingabe-Frames begrenzt. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `upscaler_resolution` | Zielauflösung des Hochskalierens. 4K ist auf 2000 Eingabe-Frames begrenzt. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 | `sharpness` | Schärfe des Hochskalierten; niedrigere Werte ergeben ein weicheres Erscheinungsbild (Standard: 5). | INT | Ja | 1 bis 5 |
 
 ### Starlight Fast 3 Eingaben
 
 | Parameter | Beschreibung | Datentyp | Erforderlich | Bereich |
 |-----------|--------------|----------|--------------|---------|
-| `upscaler_resolution` | Zielausflösung des Hochskalierens. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `upscaler_resolution` | Zielauflösung des Hochskalierens. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### Astra 2 Eingaben
 
 | Parameter | Beschreibung | Datentyp | Erforderlich | Bereich |
 |-----------|--------------|----------|--------------|---------|
-| `upscaler_resolution` | Zielausflösung des Hochskalierens. Astra 2 ist auf 1500 Eingabe-Frames begrenzt. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `upscaler_resolution` | Zielauflösung des Hochskalierens. Astra 2 ist auf 1500 Eingabe-Frames begrenzt. | COMBO | Ja | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 | `creativity` | 0 bleibt der Quelle treu, 1 fügt die meisten neuen Details hinzu (Standard: 0.5). | FLOAT | Ja | 0.0 bis 1.0 (Schritt: 0.1) |
 | `prompt` | Beschreiben Sie, was im Video zu sehen ist, statt Anweisungen zu geben (Standard: leer). | STRING | Ja | Mehrzeiliger Text |
 | `sharp` | Schärfe der Quelle vor dem Hochskalieren: 0 macht sie unscharf, 0.5 lässt sie unverändert, 1 schärft sie (Standard: 0.5). Erweiterte Einstellung. | FLOAT | Ja | 0.0 bis 1.0 (Schritt: 0.01) |
@@ -52,7 +52,7 @@ Die folgenden Abschnitte listen die Unterparameter auf, die für jede nicht deak
 - `"Starlight Fast 3"` und `"Astra 2"` unterstützen keine HDR-Videos. Verwenden Sie `"Starlight 2.7"` oder schließen Sie ein SDR-Video an.
 - `"Starlight 2.7"` ist bei `"4K (2160p)"` auf 2000 Eingabe-Frames begrenzt.
 - `"Astra 2"` ist auf 1500 Eingabe-Frames begrenzt, und sein `prompt` akzeptiert höchstens 2000 Zeichen.
-- `"FullHD (1080p)"` zielt auf eine maximale Kantenlänge von 1920 Pixeln und `"4K (2160p)"` auf eine maximale Kantenlänge von 3840 Pixeln. Die Ausgabe behält das Seitenverhältnis der Eingabe bei, wird passend zu diesem Ziel skaliert und ihre Breite und Höhe werden auf gerade Zahlen gerundet.
+- `"FullHD (1080p)"` begrenzt die kurze Seite der Ausgabe auf 1080 Pixel und die lange Seite auf 1920 Pixel, `"4K (2160p)"` begrenzt sie auf 2160 bzw. 3840 Pixel. Die Ausgabe behält das Seitenverhältnis der Eingabe bei, wird passend zu diesen Grenzen skaliert und ihre Breite und Höhe werden auf gerade Zahlen gerundet.
 - Mehrere Parameter (`sharp`, `realism`, `interpolation_slowmo`, `interpolation_duplicate`, `interpolation_duplicate_threshold`) sind in der UI als erweitert markiert und möglicherweise standardmäßig ausgeblendet.
 
 ## Ausgaben

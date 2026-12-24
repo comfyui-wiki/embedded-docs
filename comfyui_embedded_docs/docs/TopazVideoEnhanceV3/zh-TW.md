@@ -52,7 +52,7 @@ Topaz Video Enhance 節點會使用 Topaz Starlight 或 Astra 模型將影片放
 - `"Starlight Fast 3"` 與 `"Astra 2"` 不支援 HDR 影片。請使用 `"Starlight 2.7"` 或連接 SDR 影片。
 - `"Starlight 2.7"` 在 `"4K (2160p)"` 下限制為 2000 個輸入影格。
 - `"Astra 2"` 限制為 1500 個輸入影格，且其 `prompt` 最多接受 2000 個字元。
-- `"FullHD (1080p)"` 的目標是最長邊 1920 像素，`"4K (2160p)"` 的目標是最長邊 3840 像素。輸出會保留輸入的長寬比、縮放以符合該目標，且其寬度與高度會取整為偶數。
+- `"FullHD (1080p)"` 將輸出短邊限制為 1080 像素、長邊限制為 1920 像素，而 `"4K (2160p)"` 將其限制為 2160 像素與 3840 像素。輸出會保留輸入的長寬比、縮放以符合上述限制，且其寬度與高度會取整為偶數。
 - 若干參數（`sharp`、`realism`、`interpolation_slowmo`、`interpolation_duplicate`、`interpolation_duplicate_threshold`）在 UI 中標記為進階，且預設可能隱藏。
 
 ## 輸出

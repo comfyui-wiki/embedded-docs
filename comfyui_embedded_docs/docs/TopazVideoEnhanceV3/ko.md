@@ -52,7 +52,7 @@ Topaz Video Enhance 노드는 Topaz Starlight 또는 Astra 모델로 비디오�
 - `"Starlight Fast 3"` 및 `"Astra 2"`는 HDR 비디오를 지원하지 않습니다. `"Starlight 2.7"`을 사용하거나 SDR 비디오를 연결하십시오.
 - `"Starlight 2.7"`을 `"4K (2160p)"`로 사용할 때 입력 프레임 2000개로 제한됩니다.
 - `"Astra 2"`는 입력 프레임 1500개로 제한되며, `prompt`는 최대 2000자를 허용합니다.
-- `"FullHD (1080p)"`는 최대 변을 1920픽셀로, `"4K (2160p)"`는 최대 변을 3840픽셀로 목표로 합니다. 출력은 입력 종횡비를 유지하고 해당 목표에 맞게 크기가 조정되며, 너비와 높이는 짝수로 반올림됩니다.
+- `"FullHD (1080p)"`는 출력의 짧은 변을 1080픽셀, 긴 변을 1920픽셀로 제한하며, `"4K (2160p)"`는 각각 2160픽셀과 3840픽셀로 제한합니다. 출력은 입력 종횡비를 유지하고 해당 한도에 맞게 크기가 조정되며, 너비와 높이는 짝수로 반올림됩니다.
 - 여러 매개변수(`sharp`, `realism`, `interpolation_slowmo`, `interpolation_duplicate`, `interpolation_duplicate_threshold`)는 UI에서 고급으로 표시되며 기본적으로 숨겨질 수 있습니다.
 
 ## 출력

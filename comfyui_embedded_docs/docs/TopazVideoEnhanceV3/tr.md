@@ -52,7 +52,7 @@ Aşağıdaki bölümler, devre dışı bırakılmamış her seçenek için göst
 - `"Starlight Fast 3"` ve `"Astra 2"` HDR videoları desteklemez. `"Starlight 2.7"` kullanın veya bir SDR video bağlayın.
 - `"Starlight 2.7"`, `"4K (2160p)"` değerinde 2000 giriş karesiyle sınırlıdır.
 - `"Astra 2"` 1500 giriş karesiyle sınırlıdır ve `prompt` parametresi en fazla 2000 karakter kabul eder.
-- `"FullHD (1080p)"` en fazla 1920 piksel kenar uzunluğunu, `"4K (2160p)"` ise en fazla 3840 piksel kenar uzunluğunu hedefler. Çıktı, giriş en boy oranını korur, bu hedefe sığacak şekilde ölçeklenir ve genişliği ile yüksekliği çift sayılara yuvarlanır.
+- `"FullHD (1080p)"` çıktının kısa kenarını 1080 piksel, uzun kenarını 1920 piksel ile sınırlar; `"4K (2160p)"` ise bunları 2160 ve 3840 piksel ile sınırlar. Çıktı, giriş en boy oranını korur, bu sınırlara sığacak şekilde ölçeklenir ve genişliği ile yüksekliği çift sayılara yuvarlanır.
 - Çeşitli parametreler (`sharp`, `realism`, `interpolation_slowmo`, `interpolation_duplicate`, `interpolation_duplicate_threshold`) arayüzde gelişmiş olarak işaretlenmiştir ve varsayılan olarak gizlenebilir.
 
 ## Çıktılar

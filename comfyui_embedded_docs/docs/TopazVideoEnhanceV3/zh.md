@@ -52,7 +52,7 @@ Topaz Video Enhance 节点使用 Topaz Starlight 或 Astra 模型将视频放大
 - `"Starlight Fast 3"` 和 `"Astra 2"` 不支持 HDR 视频。请使用 `"Starlight 2.7"` 或连接 SDR 视频。
 - `"Starlight 2.7"` 在 `"4K (2160p)"` 下限制为 2000 输入帧。
 - `"Astra 2"` 限制为 1500 输入帧，其 `prompt` 最多接受 2000 个字符。
-- `"FullHD (1080p)"` 的目标最大边为 1920 像素，`"4K (2160p)"` 的目标最大边为 3840 像素。输出保持输入宽高比，缩放以适配该目标，其宽度和高度会舍入为偶数。
+- `"FullHD (1080p)"` 将输出短边限制为 1080 像素、长边限制为 1920 像素，而 `"4K (2160p)"` 将其限制为 2160 像素和 3840 像素。输出保持输入宽高比，缩放以适配上述限制，其宽度和高度会舍入为偶数。
 - 若干参数（`sharp`、`realism`、`interpolation_slowmo`、`interpolation_duplicate`、`interpolation_duplicate_threshold`）在 UI 中标记为高级，默认可能隐藏。
 
 ## 输出
