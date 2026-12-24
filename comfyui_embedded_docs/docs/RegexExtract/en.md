@@ -21,8 +21,9 @@ The RegexExtract node searches for patterns in text using regular expressions. I
 | Output Name | Description | Data Type |
 | --- | --- | --- |
 | `output` | The extracted text based on the selected mode and parameters | STRING |
+| `matches` | Every extracted value as a list, with one entry per match, or per selected capture group in the group modes. | STRING |
 
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/en.md)
 
 ---
-**Source fingerprint (SHA-256):** `a879e4fd7429edfada44b2f5778bb71e537a000be6c25d3f67359b9ee802812f`
+**Source fingerprint (SHA-256):** `f2227f2dba0f418bddf5d15460661e84ec5e0d70face892b5bc3dcaee2c090a1`
