@@ -21,30 +21,30 @@ Aşağıdaki bölümler, `upscaler_model` ve `interpolation_model` seçicilerini
 
 | Parametre | Açıklama | Veri Türü | Gerekli | Aralık |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet ("Astra 2" seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | Büyütmenin yaratıcılık gücü (varsayılan: 0.5). | FLOAT | Hayır | 0.0 ile 1.0 (step 0.1) |
-| `upscaler_model.prompt` | İsteğe bağlı tanımlayıcı (talimat içermeyen) sahne istemi. Ayarlandığında girişi 450 kareyle (~15s @ 30fps) sınırlar (varsayılan: boş). | STRING | Hayır | - |
-| `upscaler_model.sharp` | Geliştirme öncesi keskinlik: 0.0=Gauss bulanıklığı, 0.5=doğrudan geçiş (varsayılan), 1.0=USM keskinleştirme. | FLOAT | Hayır | 0.0 ile 1.0 (step 0.01) |
-| `upscaler_model.realism` | Çıktıyı fotoğrafik gerçekçiliğe çeker. Model varsayılanı için 0'da bırakın (varsayılan: 0.0). | FLOAT | Hayır | 0.0 ile 1.0 (step 0.01) |
+| `yükseltici_çözünürlüğü` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet ("Astra 2" seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `yaratıcılık` | Büyütmenin yaratıcılık gücü (varsayılan: 0.5). | FLOAT | Hayır | 0.0 ile 1.0 (step 0.1) |
+| `istem` | İsteğe bağlı tanımlayıcı (talimat içermeyen) sahne istemi. Ayarlandığında girişi 450 kareyle (~15s @ 30fps) sınırlar (varsayılan: boş). | STRING | Hayır | - |
+| `keskin` | Geliştirme öncesi keskinlik: 0.0=Gauss bulanıklığı, 0.5=doğrudan geçiş (varsayılan), 1.0=USM keskinleştirme. | FLOAT | Hayır | 0.0 ile 1.0 (step 0.01) |
+| `gerçekçilik` | Çıktıyı fotoğrafik gerçekçiliğe çeker. Model varsayılanı için 0'da bırakın (varsayılan: 0.0). | FLOAT | Hayır | 0.0 ile 1.0 (step 0.01) |
 
 ### Starlight (Astra) Fast Girdileri
 
 | Parametre | Açıklama | Veri Türü | Gerekli | Aralık |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `yükseltici_çözünürlüğü` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### Starlight (Astra) Creative Girdileri
 
 | Parametre | Açıklama | Veri Türü | Gerekli | Aralık |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | Büyütmenin yaratıcılık gücü (varsayılan: `"low"`). | COMBO | Hayır | `"low"`<br>`"middle"`<br>`"high"` |
+| `yükseltici_çözünürlüğü` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `yaratıcılık` | Büyütmenin yaratıcılık gücü (varsayılan: `"low"`). | COMBO | Hayır | `"low"`<br>`"middle"`<br>`"high"` |
 
 ### Starlight Precise 2.5 Girdileri
 
 | Parametre | Açıklama | Veri Türü | Gerekli | Aralık |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `yükseltici_çözünürlüğü` | Büyütmenin hedef çıktı çözünürlüğü. | COMBO | Evet (bu model seçildiğinde) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### apo-8 Girdileri
 

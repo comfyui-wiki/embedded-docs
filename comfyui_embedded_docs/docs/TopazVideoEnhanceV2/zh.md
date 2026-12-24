@@ -21,30 +21,30 @@
 
 | 参数 | 描述 | 数据类型 | 是否必需 | 范围 |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | 放大的目标输出分辨率。 | COMBO | 是（选择“Astra 2”时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | 放大的创意强度（默认值：0.5）。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.1） |
-| `upscaler_model.prompt` | 可选的描述性（而非指令性）场景提示词。设置后会将输入限制为 450 帧（约 15 秒 @ 30fps）（默认值：空）。 | STRING | 否 | - |
-| `upscaler_model.sharp` | 增强前锐度：0.0=高斯模糊，0.5=直通（默认值），1.0=USM 锐化。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.01） |
-| `upscaler_model.realism` | 使输出更接近摄影写实效果。保留为 0 以使用模型默认值（默认值：0.0）。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.01） |
+| `放大分辨率` | 放大的目标输出分辨率。 | COMBO | 是（选择“Astra 2”时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `创造力` | 放大的创意强度（默认值：0.5）。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.1） |
+| `提示词` | 可选的描述性（而非指令性）场景提示词。设置后会将输入限制为 450 帧（约 15 秒 @ 30fps）（默认值：空）。 | STRING | 否 | - |
+| `锐度` | 增强前锐度：0.0=高斯模糊，0.5=直通（默认值），1.0=USM 锐化。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.01） |
+| `真实感` | 使输出更接近摄影写实效果。保留为 0 以使用模型默认值（默认值：0.0）。 | FLOAT | 否 | 0.0 到 1.0 （步长：0.01） |
 
 ### Starlight (Astra) Fast 输入
 
 | 参数 | 描述 | 数据类型 | 是否必需 | 范围 |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `放大分辨率` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### Starlight (Astra) Creative 输入
 
 | 参数 | 描述 | 数据类型 | 是否必需 | 范围 |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | 放大的创意强度（默认值：`"low"`）。 | COMBO | 否 | `"low"`<br>`"middle"`<br>`"high"` |
+| `放大分辨率` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `创造力` | 放大的创意强度（默认值：`"low"`）。 | COMBO | 否 | `"low"`<br>`"middle"`<br>`"high"` |
 
 ### Starlight Precise 2.5 输入
 
 | 参数 | 描述 | 数据类型 | 是否必需 | 范围 |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `放大分辨率` | 放大的目标输出分辨率。 | COMBO | 是（选择此模型时） | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### apo-8 输入
 

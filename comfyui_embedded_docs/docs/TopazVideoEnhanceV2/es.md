@@ -21,30 +21,30 @@ Las siguientes secciones describen los subparámetros que aparecen para cada opc
 
 | Parámetro | Descripción | Tipo de datos | Requerido | Rango |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona "Astra 2") | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | Intensidad creativa del upscale (predeterminado: 0.5). | FLOAT | No | 0.0 a 1.0 (paso 0.1) |
-| `upscaler_model.prompt` | Indicación (prompt) de escena descriptiva opcional (no instructiva). Limita la entrada a 450 fotogramas (~15 s a 30 fps) cuando se establece (predeterminado: vacío). | STRING | No | - |
-| `upscaler_model.sharp` | Nitidez previa a la mejora: 0.0=desenfoque gaussiano, 0.5=passthrough (predeterminado), 1.0=enfoque USM. | FLOAT | No | 0.0 a 1.0 (paso 0.01) |
-| `upscaler_model.realism` | Lleva la salida hacia el realismo fotográfico. Déjelo en 0 para el valor predeterminado del modelo (predeterminado: 0.0). | FLOAT | No | 0.0 a 1.0 (paso 0.01) |
+| `upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona "Astra 2") | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `creativity` | Intensidad creativa del upscale (predeterminado: 0.5). | FLOAT | No | 0.0 a 1.0 (paso 0.1) |
+| `prompt` | Indicación (prompt) de escena descriptiva opcional (no instructiva). Limita la entrada a 450 fotogramas (~15 s a 30 fps) cuando se establece (predeterminado: vacío). | STRING | No | - |
+| `sharp` | Nitidez previa a la mejora: 0.0=desenfoque gaussiano, 0.5=passthrough (predeterminado), 1.0=enfoque USM. | FLOAT | No | 0.0 a 1.0 (paso 0.01) |
+| `realism` | Lleva la salida hacia el realismo fotográfico. Déjelo en 0 para el valor predeterminado del modelo (predeterminado: 0.0). | FLOAT | No | 0.0 a 1.0 (paso 0.01) |
 
 ### Entradas de Starlight (Astra) Fast
 
 | Parámetro | Descripción | Tipo de datos | Requerido | Rango |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### Entradas de Starlight (Astra) Creative
 
 | Parámetro | Descripción | Tipo de datos | Requerido | Rango |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
-| `upscaler_model.creativity` | Intensidad creativa del upscale (predeterminado: `"low"`). | COMBO | No | `"low"`<br>`"middle"`<br>`"high"` |
+| `upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `creativity` | Intensidad creativa del upscale (predeterminado: `"low"`). | COMBO | No | `"low"`<br>`"middle"`<br>`"high"` |
 
 ### Entradas de Starlight Precise 2.5
 
 | Parámetro | Descripción | Tipo de datos | Requerido | Rango |
 | --- | --- | --- | --- | --- |
-| `upscaler_model.upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
+| `upscaler_resolution` | Resolución de salida objetivo del upscale. | COMBO | Sí (cuando se selecciona este modelo) | `"FullHD (1080p)"`<br>`"4K (2160p)"` |
 
 ### Entradas de apo-8
 
