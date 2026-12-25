@@ -14,14 +14,14 @@ The RegexExtract node searches for patterns in text using regular expressions. I
 | `dotall` | Whether the dot (.) matches newlines (default: False) | BOOLEAN | No | - |
 | `group_index` | The capture group index to extract when using group modes (default: 1) | INT | No | 0-100 |
 
-**Note:** When using "First Group" or "All Groups" modes, the `group_index` parameter specifies which capture group to extract. Group 0 represents the entire match, while groups 1+ represent the numbered capture groups in your regex pattern.
+**Note:** When using "First Group" or "All Groups" modes, the `group_index` parameter specifies which capture group to extract. Group 0 represents the entire match, while groups 1+ represent the numbered capture groups in your regex pattern. In "All Groups" mode, matches without capture groups are skipped, so group 0 with a pattern that has no capture groups yields no entries.
 
 ## Outputs
 
 | Output Name | Description | Data Type |
 | --- | --- | --- |
 | `output` | The extracted text based on the selected mode and parameters | STRING |
-| `matches` | Every extracted value as a list, with one entry per match, or per selected capture group in the group modes. | STRING |
+| `matches` | Every extracted value as a list, with one entry per match, or per selected capture group in the group modes. In "All Groups" mode, matches without capture groups are skipped, so a pattern with no capture groups produces an empty list even when `group_index` is 0. | STRING |
 
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/en.md)
 

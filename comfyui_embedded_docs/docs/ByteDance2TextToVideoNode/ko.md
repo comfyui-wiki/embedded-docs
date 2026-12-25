@@ -88,7 +88,7 @@ Seedance 2.0 Fast와 Seedance 2.0 Mini에서 공유됩니다. 두 모델 모두 
 | `duration` | 출력 비디오의 길이(초)입니다. (기본값: 7) | INT | 예 | 4~15 |
 | `generate_audio` | 출력 비디오의 오디오 생성을 활성화합니다. (기본값: True) | BOOLEAN | 예 | True 또는 False |
 
-**참고:** `model` 선택기는 동적입니다. 각 모델 섹션 아래에 표시된 입력은 해당 모델을 선택할 때 나타납니다. 프롬프트는 공백을 제거한 후 최소 1자 이상이어야 합니다. 해상도와 길이 제한은 선택한 모델에 따라 달라집니다. Seedance 2.5는 480p/720p/1080p/4k 및 4~30초를 지원하고, Seedance 2.0은 480p/720p/1080p/4k 및 4~15초를 지원하며, Seedance 2.0 Fast와 Seedance 2.0 Mini는 480p/720p 및 4~15초만 지원합니다. Seedance 2.5 Draft는 480p만 및 4~30초를 지원합니다. Seedance 2.5 Flash는 480p/720p 및 4~30초를 지원합니다. Seedance 2.6은 720p/1080p/4k 및 4~30초를 지원합니다. Seedance 2.6 Flash는 720p/1080p 및 4~30초를 지원합니다. 모든 실행은 작업 ID를 `draft_task_id`로 반환하지만, `Seedance 2.5 Draft` 실행의 ID만 ByteDance Seedance 2.5 Draft to Final Video 노드에서 렌더링할 수 있습니다. 따라서 다른 모델을 사용할 경우 해당 출력은 연결하지 않은 상태로 두어야 하며, 그렇지 않으면 실행이 실패합니다. `seed` 값은 노드의 재실행 여부만 제어하며, 결과를 결정적으로 만들지는 않습니다.
+**참고:** `model` 선택기는 동적입니다. 각 모델 섹션 아래에 표시된 입력은 해당 모델을 선택할 때 나타납니다. 프롬프트는 공백을 제거한 후 최소 1자 이상이어야 합니다. 해상도와 길이 제한은 선택한 모델에 따라 달라집니다. Seedance 2.5는 480p/720p/1080p/4k 및 4~30초를 지원하고, Seedance 2.0은 480p/720p/1080p/4k 및 4~15초를 지원하며, Seedance 2.0 Fast와 Seedance 2.0 Mini는 480p/720p 및 4~15초만 지원합니다. Seedance 2.5 Draft는 480p만 및 4~30초를 지원합니다. Seedance 2.5 Flash는 480p/720p 및 4~30초를 지원합니다. Seedance 2.6은 720p/1080p/4k 및 4~30초를 지원합니다. Seedance 2.6 Flash는 480p/720p/1080p 및 4~30초를 지원합니다. 모든 실행은 작업 ID를 `draft_task_id`로 반환하지만, `Seedance 2.5 Draft` 실행의 ID만 ByteDance Seedance 2.5 Draft to Final Video 노드에서 렌더링할 수 있습니다. 따라서 다른 모델을 사용할 경우 해당 출력은 연결하지 않은 상태로 두어야 하며, 그렇지 않으면 실행이 실패합니다. `seed` 값은 노드의 재실행 여부만 제어하며, 결과를 결정적으로 만들지는 않습니다.
 
 ## 출력
 

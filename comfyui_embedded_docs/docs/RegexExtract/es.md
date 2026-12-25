@@ -14,14 +14,14 @@ El nodo RegexExtract busca patrones en el texto mediante expresiones regulares. 
 | `dotall` | Si el punto (.) coincide con saltos de línea (predeterminado: False) | BOOLEAN | No | - |
 | `índice_de_grupo` | El índice del grupo de captura que se extrae cuando se usan los modos de grupo (predeterminado: 1) | INT | No | 0-100 |
 
-**Nota:** Cuando se usan los modos "First Group" o "All Groups", el parámetro `group_index` especifica qué grupo de captura se debe extraer. El grupo 0 representa la coincidencia completa, mientras que los grupos 1+ representan los grupos de captura numerados del patrón de expresión regular.
+**Nota:** Cuando se usan los modos "First Group" o "All Groups", el parámetro `group_index` especifica qué grupo de captura se debe extraer. El grupo 0 representa la coincidencia completa, mientras que los grupos 1+ representan los grupos de captura numerados del patrón de expresión regular. En el modo "All Groups", las coincidencias sin grupos de captura se omiten, por lo que el grupo 0 con un patrón sin grupos de captura no devuelve ninguna entrada.
 
 ## Salidas
 
 | Nombre de salida | Descripción | Tipo de datos |
 | --- | --- | --- |
 | `output` | El texto extraído según el modo y los parámetros seleccionados | STRING |
-| `coincidencias` | Cada valor extraído como una lista, con una entrada por coincidencia o por grupo de captura seleccionado en los modos de grupo. | STRING |
+| `coincidencias` | Cada valor extraído como una lista, con una entrada por coincidencia o por grupo de captura seleccionado en los modos de grupo. En el modo "All Groups", las coincidencias sin grupos de captura se omiten, por lo que un patrón sin grupos de captura devuelve una lista vacía incluso con `group_index` en 0. | STRING |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/es.md)
 

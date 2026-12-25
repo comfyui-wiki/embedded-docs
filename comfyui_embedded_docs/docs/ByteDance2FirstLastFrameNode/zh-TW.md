@@ -1,8 +1,8 @@
 # ByteDance Seedance 2.6 首尾影格轉影片
 
-此節點使用 ByteDance Seedance 模型，從必要的第一幀影像與選用的最後一幀影像生成影片。您以文字提示描述影片內容；第一幀引導影片開頭，最後一幀引導影片結尾。它支援 Seedance 2.6、Seedance 2.5 以及 Seedance 2.0 系列（Seedance 2.0、Seedance 2.0 Fast 與 Seedance 2.0 Mini）。選擇 `Seedance 2.5 Draft` 模型則會改為渲染快速的 480p 預覽；請將產生的 `draft_task_id` 連接到 ByteDance Seedance 2.5 Draft to Final Video 節點，以渲染 1080p 或 4k 的最終成品。
-
 ## 概述
+
+此節點使用 ByteDance Seedance 模型，從必要的第一幀影像與選用的最後一幀影像生成影片。您以文字提示描述影片內容；第一幀引導影片開頭，最後一幀引導影片結尾。它支援 Seedance 2.6、Seedance 2.5 以及 Seedance 2.0 系列（Seedance 2.0、Seedance 2.0 Fast 與 Seedance 2.0 Mini）。選擇 `Seedance 2.5 Draft` 模型則會改為渲染快速的 480p 預覽；請將產生的 `draft_task_id` 連接到 ByteDance Seedance 2.5 Draft to Final Video 節點，以渲染 1080p 或 4k 的最終成品。
 
 ## 輸入
 

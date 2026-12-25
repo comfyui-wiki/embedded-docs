@@ -14,14 +14,14 @@ O nó RegexExtract pesquisa padrões em texto usando expressões regulares. Ele 
 | `dotall` | Se o ponto (.) corresponde a novas linhas (padrão: False) | BOOLEAN | Não | - |
 | `indice_grupo` | O índice do grupo de captura a extrair ao usar os modos de grupo (padrão: 1) | INT | Não | 0-100 |
 
-**Nota:** Ao usar os modos "First Group" ou "All Groups", o parâmetro `group_index` especifica qual grupo de captura será extraído. O grupo 0 representa a correspondência inteira, enquanto os grupos 1+ representam os grupos de captura numerados no seu padrão de regex.
+**Nota:** Ao usar os modos "First Group" ou "All Groups", o parâmetro `group_index` especifica qual grupo de captura será extraído. O grupo 0 representa a correspondência inteira, enquanto os grupos 1+ representam os grupos de captura numerados no seu padrão de regex. No modo "All Groups", as correspondências sem grupos de captura são ignoradas, portanto o grupo 0 com um padrão sem grupos de captura não retorna entradas.
 
 ## Saídas
 
 | Nome da Saída | Descrição | Tipo de Dados |
 | --- | --- | --- |
 | `output` | O texto extraído com base no modo e nos parâmetros selecionados | STRING |
-| `correspondências` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. | STRING |
+| `correspondências` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. No modo "All Groups", as correspondências sem grupos de captura são ignoradas, portanto um padrão sem grupos de captura retorna uma lista vazia mesmo com `group_index` igual a 0. | STRING |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/pt-BR.md)
 

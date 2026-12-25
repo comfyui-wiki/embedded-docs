@@ -14,14 +14,14 @@ Le nœud RegexExtract recherche des motifs dans un texte à l'aide d'expressions
 | `dotall` | Indique si le point (.) correspond aux retours à la ligne (par défaut : False) | BOOLEAN | Non | - |
 | `index_groupe` | Indice du groupe de capture à extraire lors de l'utilisation des modes de groupe (par défaut : 1) | INT | Non | 0-100 |
 
-**Remarque :** Lorsque vous utilisez les modes "First Group" ou "All Groups", le paramètre `group_index` spécifie quel groupe de capture extraire. Le groupe 0 représente la correspondance entière, tandis que les groupes 1+ représentent les groupes de capture numérotés dans votre motif regex.
+**Remarque :** Lorsque vous utilisez les modes "First Group" ou "All Groups", le paramètre `group_index` spécifie quel groupe de capture extraire. Le groupe 0 représente la correspondance entière, tandis que les groupes 1+ représentent les groupes de capture numérotés dans votre motif regex. En mode "All Groups", les correspondances sans groupe de capture sont ignorées : le groupe 0 avec un motif sans groupe de capture ne renvoie aucune entrée.
 
 ## Sorties
 
 | Nom de sortie | Description | Type de données |
 | --- | --- | --- |
 | `output` | Texte extrait selon le mode et les paramètres sélectionnés | STRING |
-| `correspondances` | Chaque valeur extraite sous forme de liste, avec une entrée par correspondance, ou par groupe de capture sélectionné dans les modes de groupe. | STRING |
+| `correspondances` | Chaque valeur extraite sous forme de liste, avec une entrée par correspondance, ou par groupe de capture sélectionné dans les modes de groupe. En mode "All Groups", les correspondances sans groupe de capture sont ignorées : un motif sans groupe de capture renvoie donc une liste vide même avec `group_index` à 0. | STRING |
 
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/fr.md)
 

@@ -14,14 +14,14 @@ Il nodo RegexExtract cerca pattern nel testo utilizzando espressioni regolari. P
 | `dotall` | Indica se il punto (.) corrisponde ai caratteri di nuova riga (predefinito: False) | BOOLEAN | No | - |
 | `indice_gruppo` | L'indice del gruppo di cattura da estrarre quando si utilizzano le modalità gruppo (predefinito: 1) | INT | No | 0-100 |
 
-**Nota:** Quando si utilizzano le modalità "First Group" o "All Groups", il parametro `group_index` specifica quale gruppo di cattura estrarre. Il gruppo 0 rappresenta l'intera corrispondenza, mentre i gruppi 1+ rappresentano i gruppi di cattura numerati nel pattern regex.
+**Nota:** Quando si utilizzano le modalità "First Group" o "All Groups", il parametro `group_index` specifica quale gruppo di cattura estrarre. Il gruppo 0 rappresenta l'intera corrispondenza, mentre i gruppi 1+ rappresentano i gruppi di cattura numerati nel pattern regex. In modalità "All Groups", le corrispondenze senza gruppi di cattura vengono saltate, quindi il gruppo 0 con un pattern senza gruppi di cattura non restituisce voci.
 
 ## Output
 
 | Nome output | Descrizione | Tipo di dato |
 | --- | --- | --- |
 | `output` | Il testo estratto in base alla modalità e ai parametri selezionati | STRING |
-| `corrispondenze` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. | STRING |
+| `corrispondenze` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. In modalità "All Groups", le corrispondenze senza gruppi di cattura vengono saltate, quindi un pattern senza gruppi di cattura restituisce una lista vuota anche con `group_index` impostato a 0. | STRING |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/it.md)
 

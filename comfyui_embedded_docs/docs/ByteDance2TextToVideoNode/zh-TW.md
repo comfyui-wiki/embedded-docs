@@ -88,7 +88,7 @@
 | `duration` | 輸出影片的時長，以秒為單位。（預設：7） | INT | 是 | 4 至 15 |
 | `generate_audio` | 為輸出影片啟用音訊生成。（預設：True） | BOOLEAN | 是 | True / False |
 
-**注意：** `model` 選擇器是動態的；各模型區段下方顯示的輸入，會在選擇該模型時出現。移除空白字元後，提示的長度必須至少為 1 個字元。解析度與時長限制取決於所選模型：Seedance 2.5 支援 480p/720p/1080p/4k 與 4 至 30 秒，Seedance 2.0 支援 480p/720p/1080p/4k 與 4 至 15 秒，而 Seedance 2.0 Fast 與 Seedance 2.0 Mini 僅支援 480p/720p 與 4 至 15 秒；Seedance 2.5 Draft 僅支援 480p 與 4 至 30 秒。Seedance 2.5 Flash 支援 480p/720p 與 4 至 30 秒。Seedance 2.6 支援 720p/1080p/4k 與 4 至 30 秒。Seedance 2.6 Flash 支援 720p/1080p 與 4 至 30 秒。每次執行都會將其任務 ID 回傳為 `draft_task_id`，但只有 `Seedance 2.5 Draft` 執行的 ID 才能由 ByteDance Seedance 2.5 Draft to Final Video 節點渲染，因此使用其他模型時，該輸出必須保持未連接，否則執行會失敗。`seed` 值僅控制此節點是否重新執行，並不會使結果變成決定性。
+**注意：** `model` 選擇器是動態的；各模型區段下方顯示的輸入，會在選擇該模型時出現。移除空白字元後，提示的長度必須至少為 1 個字元。解析度與時長限制取決於所選模型：Seedance 2.5 支援 480p/720p/1080p/4k 與 4 至 30 秒，Seedance 2.0 支援 480p/720p/1080p/4k 與 4 至 15 秒，而 Seedance 2.0 Fast 與 Seedance 2.0 Mini 僅支援 480p/720p 與 4 至 15 秒；Seedance 2.5 Draft 僅支援 480p 與 4 至 30 秒。Seedance 2.5 Flash 支援 480p/720p 與 4 至 30 秒。Seedance 2.6 支援 720p/1080p/4k 與 4 至 30 秒。Seedance 2.6 Flash 支援 480p/720p/1080p 與 4 至 30 秒。每次執行都會將其任務 ID 回傳為 `draft_task_id`，但只有 `Seedance 2.5 Draft` 執行的 ID 才能由 ByteDance Seedance 2.5 Draft to Final Video 節點渲染，因此使用其他模型時，該輸出必須保持未連接，否則執行會失敗。`seed` 值僅控制此節點是否重新執行，並不會使結果變成決定性。
 
 ## 輸出
 

@@ -14,14 +14,14 @@ RegexExtract düğümü, düzenli ifadeler kullanarak metinde desen arar. İlk e
 | `nokta her şey` | Noktanın (.) yeni satırlarla eşleşip eşleşmeyeceği (varsayılan: False) | BOOLEAN | Hayır | - |
 | `grup_indeksi` | Grup modları kullanılırken çıkarılacak yakalama grubu dizini (varsayılan: 1) | INT | Hayır | 0-100 |
 
-**Not:** "First Group" veya "All Groups" modları kullanılırken `group_index` parametresi hangi yakalama grubunun çıkarılacağını belirtir. Grup 0, eşleşmenin tamamını temsil eder; 1+ gruplar ise regex deseninizdeki numaralandırılmış yakalama gruplarını temsil eder.
+**Not:** "First Group" veya "All Groups" modları kullanılırken `group_index` parametresi hangi yakalama grubunun çıkarılacağını belirtir. Grup 0, eşleşmenin tamamını temsil eder; 1+ gruplar ise regex deseninizdeki numaralandırılmış yakalama gruplarını temsil eder. "All Groups" modunda yakalama grubu içermeyen eşleşmeler atlanır; bu nedenle yakalama grubu olmayan bir desende grup 0 hiçbir giriş döndürmez.
 
 ## Çıktılar
 
 | Çıktı Adı | Açıklama | Veri Türü |
 | --- | --- | --- |
 | `output` | Seçilen moda ve parametrelere göre çıkarılan metin | STRING |
-| `eşleşmeler` | Her çıkarılan değer bir liste olarak; her eşleşme başına veya grup modlarında seçilen yakalama grubu başına bir giriş içerir. | STRING |
+| `eşleşmeler` | Her çıkarılan değer bir liste olarak; her eşleşme başına veya grup modlarında seçilen yakalama grubu başına bir giriş içerir. "All Groups" modunda yakalama grubu içermeyen eşleşmeler atlanır; bu nedenle yakalama grubu olmayan bir desen, `group_index` 0 olsa bile boş bir liste döndürür. | STRING |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/tr.md)
 

@@ -14,14 +14,14 @@ Der RegexExtract-Node durchsucht Text mithilfe regulärer Ausdrücke nach Muster
 | `dotall` | Gibt an, ob der Punkt (.) auch Zeilenumbrüche erfasst (Standard: False) | BOOLEAN | Nein | - |
 | `group_index` | Der Index der Capture-Gruppe, der bei Verwendung der Gruppenmodi extrahiert wird (Standard: 1) | INT | Nein | 0-100 |
 
-**Hinweis:** Bei Verwendung der Modi "First Group" oder "All Groups" legt der Parameter `group_index` fest, welche Capture-Gruppe extrahiert wird. Gruppe 0 steht für die gesamte Übereinstimmung, während Gruppen 1+ die nummerierten Capture-Gruppen in Ihrem Regex-Muster darstellen.
+**Hinweis:** Bei Verwendung der Modi "First Group" oder "All Groups" legt der Parameter `group_index` fest, welche Capture-Gruppe extrahiert wird. Gruppe 0 steht für die gesamte Übereinstimmung, während Gruppen 1+ die nummerierten Capture-Gruppen in Ihrem Regex-Muster darstellen. Im Modus "All Groups" werden Übereinstimmungen ohne Capture-Gruppen übersprungen, sodass Gruppe 0 bei einem Muster ohne Capture-Gruppen keine Einträge liefert.
 
 ## Ausgaben
 
 | Ausgabenname | Beschreibung | Datentyp |
 | --- | --- | --- |
 | `output` | Der extrahierte Text basierend auf dem ausgewählten Modus und den Parametern | STRING |
-| `Übereinstimmungen` | Jeder extrahierte Wert als Liste, mit einem Eintrag pro Übereinstimmung oder pro ausgewählter Capture-Gruppe in den Gruppenmodi. | STRING |
+| `Übereinstimmungen` | Jeder extrahierte Wert als Liste, mit einem Eintrag pro Übereinstimmung oder pro ausgewählter Capture-Gruppe in den Gruppenmodi. Im Modus "All Groups" werden Übereinstimmungen ohne Capture-Gruppen übersprungen, sodass ein Muster ohne Capture-Gruppen auch bei `group_index` 0 eine leere Liste ergibt. | STRING |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/de.md)
 
