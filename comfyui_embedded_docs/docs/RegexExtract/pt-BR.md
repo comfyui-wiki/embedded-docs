@@ -21,7 +21,7 @@ O nó RegexExtract pesquisa padrões em texto usando expressões regulares. Ele 
 | Nome da Saída | Descrição | Tipo de Dados |
 | --- | --- | --- |
 | `output` | O texto extraído com base no modo e nos parâmetros selecionados | STRING |
-| `correspondências` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. No modo "All Groups", as correspondências sem grupos de captura são ignoradas, portanto um padrão sem grupos de captura retorna uma lista vazia mesmo com `group_index` igual a 0. | STRING |
+| `correspondências` | Cada valor extraído como uma lista, com uma entrada por correspondência ou por grupo de captura selecionado nos modos de grupo. No modo "All Matches", se o padrão contiver grupos de captura, cada entrada é o primeiro grupo de captura daquela correspondência em vez da correspondência completa. No modo "All Groups", as correspondências sem grupos de captura são ignoradas, portanto um padrão sem grupos de captura retorna uma lista vazia mesmo com `group_index` igual a 0. | STRING |
 
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/pt-BR.md)
 

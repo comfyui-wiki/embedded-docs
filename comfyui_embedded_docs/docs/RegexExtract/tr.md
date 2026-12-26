@@ -21,7 +21,7 @@ RegexExtract düğümü, düzenli ifadeler kullanarak metinde desen arar. İlk e
 | Çıktı Adı | Açıklama | Veri Türü |
 | --- | --- | --- |
 | `output` | Seçilen moda ve parametrelere göre çıkarılan metin | STRING |
-| `eşleşmeler` | Her çıkarılan değer bir liste olarak; her eşleşme başına veya grup modlarında seçilen yakalama grubu başına bir giriş içerir. "All Groups" modunda yakalama grubu içermeyen eşleşmeler atlanır; bu nedenle yakalama grubu olmayan bir desen, `group_index` 0 olsa bile boş bir liste döndürür. | STRING |
+| `eşleşmeler` | Her çıkarılan değer bir liste olarak; her eşleşme başına veya grup modlarında seçilen yakalama grubu başına bir giriş içerir. "All Matches" modunda desen yakalama grupları içeriyorsa, her giriş tam eşleşme yerine o eşleşmenin ilk yakalama grubudur. "All Groups" modunda yakalama grubu içermeyen eşleşmeler atlanır; bu nedenle yakalama grubu olmayan bir desen, `group_index` 0 olsa bile boş bir liste döndürür. | STRING |
 
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/tr.md)
 

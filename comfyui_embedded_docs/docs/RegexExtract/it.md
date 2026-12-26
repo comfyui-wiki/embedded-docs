@@ -21,7 +21,7 @@ Il nodo RegexExtract cerca pattern nel testo utilizzando espressioni regolari. P
 | Nome output | Descrizione | Tipo di dato |
 | --- | --- | --- |
 | `output` | Il testo estratto in base alla modalità e ai parametri selezionati | STRING |
-| `corrispondenze` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. In modalità "All Groups", le corrispondenze senza gruppi di cattura vengono saltate, quindi un pattern senza gruppi di cattura restituisce una lista vuota anche con `group_index` impostato a 0. | STRING |
+| `corrispondenze` | Ogni valore estratto come lista, con una voce per corrispondenza, o per gruppo di cattura selezionato nelle modalità gruppo. In modalità "All Matches", se il pattern contiene gruppi di cattura, ogni voce è il primo gruppo di cattura di quella corrispondenza invece della corrispondenza completa. In modalità "All Groups", le corrispondenze senza gruppi di cattura vengono saltate, quindi un pattern senza gruppi di cattura restituisce una lista vuota anche con `group_index` impostato a 0. | STRING |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/it.md)
 

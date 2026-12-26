@@ -21,7 +21,7 @@ El nodo RegexExtract busca patrones en el texto mediante expresiones regulares. 
 | Nombre de salida | Descripción | Tipo de datos |
 | --- | --- | --- |
 | `output` | El texto extraído según el modo y los parámetros seleccionados | STRING |
-| `coincidencias` | Cada valor extraído como una lista, con una entrada por coincidencia o por grupo de captura seleccionado en los modos de grupo. En el modo "All Groups", las coincidencias sin grupos de captura se omiten, por lo que un patrón sin grupos de captura devuelve una lista vacía incluso con `group_index` en 0. | STRING |
+| `coincidencias` | Cada valor extraído como una lista, con una entrada por coincidencia o por grupo de captura seleccionado en los modos de grupo. En el modo "All Matches", si el patrón contiene grupos de captura, cada entrada es el primer grupo de captura de esa coincidencia en lugar de la coincidencia completa. En el modo "All Groups", las coincidencias sin grupos de captura se omiten, por lo que un patrón sin grupos de captura devuelve una lista vacía incluso con `group_index` en 0. | STRING |
 
 > Esta documentación fue generada por IA. Si encuentra algún error o tiene sugerencias de mejora, ¡no dude en contribuir! [Editar en GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/RegexExtract/es.md)
 
