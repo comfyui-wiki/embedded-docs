@@ -1,8 +1,10 @@
-# Quiver 텍스트를 SVG로 변환
+# Quiver 텍스트를 SVG로 변환 (레거시)
 
 Quiver AI를 사용하여 텍스트 프롬프트로부터 확장 가능한 벡터 그래픽(SVG)을 생성합니다. 선택적으로 참조 이미지와 스타일 지침을 사용하여 생성을 안내할 수 있습니다.
 
 `model`을 선택하면 아래에 나열된 모델별 매개변수가 표시됩니다.
+
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
 
 ## 입력
 
@@ -38,4 +40,4 @@ Quiver AI를 사용하여 텍스트 프롬프트로부터 확장 가능한 벡�
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

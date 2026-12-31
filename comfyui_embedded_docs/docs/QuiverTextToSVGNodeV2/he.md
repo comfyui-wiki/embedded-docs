@@ -1,8 +1,10 @@
-# Quiver טקסט ל-SVG
+# Quiver טקסט ל-SVG (מדור קודם)
 
 צור גרפיקה וקטורית סקלאבילית (SVG) מתוך פרומפט טקסט עם Quiver AI. תמונות עזר אופציונליות והוראות סגנון יכולות להנחות את היצירה.
 
 בחירה ב-`model` חושפת את הפרמטרים הספציפיים למודל המפורטים להלן.
+
+**הערה:** צומת זה מסומן כמיושן בקוד המקור.
 
 ## קלטים
 
@@ -38,4 +40,4 @@
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/he.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

@@ -1,8 +1,10 @@
-# Quiver 이미지를 SVG로
+# Quiver 이미지를 SVG로 (레거시)
 
 Quiver AI를 사용하여 래스터 이미지를 확장 가능한 벡터 그래픽(SVG)으로 벡터화합니다. 이미지는 Quiver AI의 API로 전송되며, API는 벡터화된 결과를 반환합니다.
 
 `model`을 선택하면 아래에 나열된 모델별 매개변수가 표시됩니다.
+
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
 
 ## 입력
 
@@ -38,4 +40,4 @@ Quiver AI를 사용하여 래스터 이미지를 확장 가능한 벡터 그래�
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

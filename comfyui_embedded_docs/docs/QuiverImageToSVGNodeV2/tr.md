@@ -1,8 +1,10 @@
-# Quiver Görüntüyü SVG'ye Dönüştür
+# Quiver Görüntüyü SVG'ye Dönüştür (Eski)
 
 Quiver AI ile raster bir görüntüyü ölçeklenebilir vektör grafiğe (SVG) dönüştürün. Görüntü Quiver AI'nin API'sine gönderilir ve API vektörleştirilmiş sonucu döndürür.
 
 Bir `model` seçmek, aşağıda listelenen modele özgü parametreleri gösterir.
+
+**Not:** Bu düğüm, kaynak kodunda kullanımdan kaldırılmış olarak işaretlenmiştir.
 
 ## Girdiler
 
@@ -38,4 +40,4 @@ Bir `model` seçmek, aşağıda listelenen modele özgü parametreleri gösterir
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

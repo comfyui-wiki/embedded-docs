@@ -1,8 +1,10 @@
-# Quiver 影像轉 SVG
+# Quiver 影像轉 SVG（舊版）
 
 使用 Quiver AI 將點陣影像向量化為可縮放的向量圖形（SVG）。影像會傳送至 Quiver AI 的 API，並由該 API 傳回向量化結果。
 
 選取 `model` 會顯示下方列出的模型特定參數。
+
+**注意：** 此節點在原始碼中標記為已棄用。
 
 ## 輸入
 
@@ -38,4 +40,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

@@ -1,17 +1,17 @@
-# Bildfarben invertieren
+# Bild/Maske invertieren
 
-Der `ImageInvert`-Node dient dazu, die Farben eines Bildes zu invertieren, indem jeder Pixel-Farbwert effektiv in seine Komplementärfarbe auf dem Farbkreis umgewandelt wird. Dieser Vorgang ist nützlich, um Negativbilder oder visuelle Effekte zu erzeugen, die eine Farbinvertierung erfordern.
+Der `ImageInvert`-Node invertiert die Farben eines Bildes oder die Werte einer Maske und wandelt jeden Pixel in seinen Komplementärwert um. Bei einem Bild wird jede Farbe durch ihre Komplementärfarbe auf dem Farbkreis ersetzt, was nützlich ist, um Negativbilder oder visuelle Effekte zu erzeugen. Bei einer Maske wird jeder Wert durch seinen Kehrwert (1 minus dem Wert) ersetzt; bei einer Maske als Eingabe wird wieder eine Maske ausgegeben.
 
 ## Eingaben
 
 | Parameter | Beschreibung | Datentyp |
 | --- | --- | --- |
-| `image` | Der Parameter `image` steht für das zu invertierende Eingabebild. Er ist entscheidend, um das Zielbild anzugeben, dessen Farben invertiert werden sollen, und beeinflusst die Ausführung des Nodes sowie das visuelle Ergebnis des Invertierungsprozesses. | `IMAGE` |
+| `image` | Das zu invertierende Eingabebild oder die Eingabemaske. Wenn ein Bild mit Alpha-Kanal verbunden wird, bleibt der Alpha-Kanal unverändert. | `IMAGE oder MASK` |
 
 ## Ausgaben
 
 | Parameter | Beschreibung | Datentyp |
 | --- | --- | --- |
-| `image` | Die Ausgabe ist eine invertierte Version des Eingabebildes, bei der der Farbwert jedes Pixels in seine Komplementärfarbe umgewandelt wurde. | `IMAGE` |
+| `inverted` | Das invertierte Bild oder die invertierte Maske. | `IMAGE oder MASK` |
 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/ImageInvert/de.md)

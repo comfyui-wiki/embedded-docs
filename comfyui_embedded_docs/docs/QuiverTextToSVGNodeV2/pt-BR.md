@@ -1,8 +1,10 @@
-# Texto para SVG do Quiver
+# Texto para SVG do Quiver (Legado)
 
 Gere um gráfico vetorial escalável (SVG) a partir de um prompt de texto com o Quiver AI. Imagens de referência e instruções de estilo opcionais podem orientar a geração.
 
 Selecionar um `model` revela os parâmetros específicos do modelo listados abaixo.
+
+**Nota:** Este nó está marcado como obsoleto no código-fonte.
 
 ## Entradas
 
@@ -38,4 +40,4 @@ Selecionar um `model` revela os parâmetros específicos do modelo listados abai
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/pt-BR.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

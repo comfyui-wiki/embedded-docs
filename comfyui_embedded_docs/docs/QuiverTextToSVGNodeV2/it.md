@@ -1,8 +1,10 @@
-# Testo Quiver in SVG
+# Testo Quiver in SVG (Legacy)
 
 Genera un grafico vettoriale scalabile (SVG) da un prompt testuale con Quiver AI. Immagini di riferimento e istruzioni di stile opzionali possono guidare la generazione.
 
 Selezionando un `model` vengono mostrati i parametri specifici del modello elencati di seguito.
+
+**Nota:** Questo nodo è contrassegnato come deprecato nel codice sorgente.
 
 ## Input
 
@@ -38,4 +40,4 @@ Selezionando un `model` vengono mostrati i parametri specifici del modello elenc
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/it.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`
