@@ -1,5 +1,7 @@
 # Hunyuan3D：模型展UV
 
+**注意：** 此節點在原始碼中標記為已棄用。
+
 ## 概述
 
 此節點使用騰訊 Hunyuan3D API 對 3D 模型執行 UV 展開。它接收一個 3D 模型檔案作為輸入，將其發送到 API 進行處理，並以 OBJ 和 FBX 格式返回處理後的模型，同時生成 UV 紋理影像。輸入模型的面數必須少於 30,000 個。
@@ -22,4 +24,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

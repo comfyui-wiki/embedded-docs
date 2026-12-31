@@ -2,6 +2,8 @@
 
 הצומת מבצע רטופולוגיה חכמה על מודל תלת-ממדי, ויוצר אוטומטית מש חדש ונקי יותר עם מספר מצולעים מיטבי. הוא מתחבר ל-API של Tencent Hunyuan 3D כדי לעבד את המודל, ותומך בפורמטים GLB ו-OBJ עד 200MB. הצומת מחזיר את המודל המעובד כקובץ OBJ.
 
+**הערה:** צומת זה מסומן כמיושן בקוד המקור.
+
 ## קלטים
 
 | פרמטר | תיאור | סוג נתונים | חובה | טווח |
@@ -22,4 +24,4 @@
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/he.md)
 
 ---
-**Source fingerprint (SHA-256):** `effbccb4d239ffb6b575fc547dd54cbb61aa4508502345cb5bef1d66b320926b`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

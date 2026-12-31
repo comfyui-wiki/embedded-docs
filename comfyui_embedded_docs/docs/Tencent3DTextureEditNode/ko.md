@@ -2,6 +2,8 @@
 
 이 노드는 Tencent Hunyuan3D API를 사용하여 3D 모델의 텍스처를 편집합니다. 3D 모델과 원하는 변경 사항에 대한 텍스트 설명을 제공하면, 노드가 사용자의 프롬프트에 따라 텍스처가 다시 그려진 새로운 버전의 모델을 반환합니다.
 
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
+
 ## 입력
 
 | 매개변수 | 설명 | 데이터 타입 | 필수 여부 | 범위 |
@@ -23,4 +25,4 @@
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `c8e81fcfc24707746b8d1291d31aff325523cd93a627b896402ce1b5a96c7e87`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

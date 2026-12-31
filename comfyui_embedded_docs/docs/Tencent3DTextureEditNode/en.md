@@ -2,6 +2,8 @@
 
 This node uses the Tencent Hunyuan3D API to edit the textures of a 3D model. You provide a 3D model and a text description of the desired changes, and the node returns a new version of the model with its textures redrawn according to your prompt.
 
+**Note:** This node is marked as deprecated in the source code.
+
 ## Inputs
 
 | Parameter | Description | Data Type | Required | Range |
@@ -23,4 +25,4 @@ This node uses the Tencent Hunyuan3D API to edit the textures of a 3D model. You
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/en.md)
 
 ---
-**Source fingerprint (SHA-256):** `eedddc8bd47a4af6e45a516f2817e7c1dded575d9e28ea9b66a1d7a39b93526c`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

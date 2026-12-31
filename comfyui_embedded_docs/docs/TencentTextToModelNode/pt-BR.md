@@ -4,6 +4,8 @@ Esta documentação foi gerada por IA. Se você encontrar algum erro ou tiver su
 
 Este nó utiliza a API Hunyuan3D Pro da Tencent para gerar um modelo 3D a partir de uma descrição textual. Ele envia uma requisição para criar uma tarefa de geração, consulta o resultado e baixa os arquivos finais do modelo nos formatos GLB e OBJ.
 
+**Nota:** Este nó está marcado como obsoleto no código-fonte.
+
 ## Entradas
 
 | Parâmetro | Descrição | Tipo de Dado | Obrigatório | Intervalo |
@@ -30,4 +32,4 @@ Este nó utiliza a API Hunyuan3D Pro da Tencent para gerar um modelo 3D a partir
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/pt-BR.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

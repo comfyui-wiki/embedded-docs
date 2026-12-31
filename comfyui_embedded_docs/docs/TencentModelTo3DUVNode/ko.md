@@ -2,6 +2,8 @@
 
 이 노드는 Tencent Hunyuan3D API를 사용하여 3D 모델에 UV 전개를 수행합니다. 3D 모델 파일을 입력으로 받아 API로 전송하여 처리한 후, 처리된 모델을 OBJ 및 FBX 형식과 함께 생성된 UV 텍스처 이미지를 반환합니다. 입력 모델의 면 수는 30,000개 미만이어야 합니다.
 
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
+
 ## 입력
 
 | 매개변수 | 설명 | 데이터 타입 | 필수 여부 | 범위 |
@@ -20,4 +22,4 @@
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

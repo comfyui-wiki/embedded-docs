@@ -2,6 +2,8 @@
 
 이 노드는 3D 모델에 대해 스마트 리토폴로지를 수행하여 최적화된 폴리곤 수로 새롭고 깔끔한 메시를 자동으로 생성합니다. Tencent Hunyuan 3D API에 연결하여 모델을 처리하며, 최대 200MB까지의 GLB 및 OBJ 파일 형식을 지원합니다. 이 노드는 처리된 모델을 OBJ 파일로 반환합니다.
 
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
+
 ## 입력
 
 | 매개변수 | 설명 | 데이터 타입 | 필수 | 범위 |
@@ -22,4 +24,4 @@
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `13c2dce5f5fbc46a505d0366d8da1c4e762d3a64d11fae1bcceebd510b273f62`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

@@ -2,6 +2,8 @@
 
 此节点对 3D 模型执行智能重拓扑，自动创建具有优化多边形数量的全新、更干净的网格。它连接到腾讯混元 3D API 来处理模型，支持最大 200MB 的 GLB 和 OBJ 文件格式。该节点以 OBJ 文件形式返回处理后的模型。
 
+**注意：** 此节点在源代码中已标记为弃用。
+
 ## 输入
 
 | 参数 | 描述 | 数据类型 | 是否必填 | 范围 |
@@ -22,4 +24,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `13c2dce5f5fbc46a505d0366d8da1c4e762d3a64d11fae1bcceebd510b273f62`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

@@ -2,6 +2,8 @@
 
 此節點使用騰訊混元3D API來編輯3D模型的紋理。您提供一個3D模型以及所需變更的文字描述，節點會根據您的提示重新繪製紋理，並傳回模型的新版本。
 
+**注意：** 此節點在原始碼中標記為已棄用。
+
 ## 輸入
 
 | 參數 | 說明 | 資料類型 | 必要 | 範圍 |
@@ -23,4 +25,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `c8e81fcfc24707746b8d1291d31aff325523cd93a627b896402ce1b5a96c7e87`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

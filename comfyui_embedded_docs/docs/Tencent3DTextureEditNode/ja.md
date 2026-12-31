@@ -2,6 +2,8 @@
 
 このノードは、Tencent Hunyuan3D API を使用して 3D モデルのテクスチャを編集します。3D モデルと希望する変更内容のテキスト説明を入力すると、プロンプトに従ってテクスチャが再描画された新しいバージョンのモデルが返されます。
 
+**注：** このノードはソースコード上で非推奨としてマークされています。
+
 ## 入力
 
 | パラメータ | 説明 | データ型 | 必須 | 範囲 |
@@ -23,4 +25,4 @@
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `c8e81fcfc24707746b8d1291d31aff325523cd93a627b896402ce1b5a96c7e87`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

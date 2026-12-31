@@ -2,6 +2,8 @@
 
 이 노드는 Tencent의 Hunyuan3D Pro API를 사용하여 하나 이상의 입력 이미지로부터 3D 모델을 생성합니다. 이미지를 처리하여 API로 전송한 후, 생성된 3D 모델 파일을 GLB 및 OBJ 형식과 함께 선택적 텍스처 맵으로 반환합니다.
 
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
+
 ## 입력
 
 | 매개변수 | 설명 | 데이터 타입 | 필수 여부 | 범위 |
@@ -34,4 +36,4 @@
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentImageToModelNode/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `dcf627a30c7680f652e158b54d73bdcaff56321134940cc36630342f3d34d52a`
+**Source fingerprint (SHA-256):** `e8794413171fa49db2e17acdda02d875f6287d88ac8992ee399de7162c0925fa`

@@ -2,6 +2,8 @@
 
 Questo nodo utilizza l'API Tencent Hunyuan3D per modificare le texture di un modello 3D. Fornisci un modello 3D e una descrizione testuale delle modifiche desiderate; il nodo restituisce una nuova versione del modello con le texture ridisegnate in base al prompt fornito.
 
+**Nota:** Questo nodo è contrassegnato come deprecato nel codice sorgente.
+
 ## Input
 
 | Parametro | Descrizione | Tipo di dato | Obbligatorio | Intervallo |
@@ -18,9 +20,9 @@ Questo nodo utilizza l'API Tencent Hunyuan3D per modificare le texture di un mod
 |-------------|-------------|-----------|
 | `GLB` | Il modello 3D elaborato in formato GLB. | FILE3D |
 | `OBJ` | Il modello 3D elaborato in formato OBJ. | FILE3D |
-| `texture_image` | L'immagine della texture appena generata per il modello 3D. | IMAGE |
+| `immagine_texture` | L'immagine della texture appena generata per il modello 3D. | IMAGE |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/it.md)
 
 ---
-**Source fingerprint (SHA-256):** `eedddc8bd47a4af6e45a516f2817e7c1dded575d9e28ea9b66a1d7a39b93526c`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

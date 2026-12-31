@@ -2,6 +2,8 @@
 
 Bu düğüm, bir 3B model üzerinde akıllı yeniden topoloji gerçekleştirerek optimize edilmiş çokgen sayısına sahip yeni, daha temiz bir ağ otomatik olarak oluşturur. Modeli işlemek için bir Tencent Hunyuan 3D API'sine bağlanır ve 200MB'a kadar GLB ve OBJ dosya formatlarını destekler. Düğüm, işlenmiş modeli bir OBJ dosyası olarak döndürür.
 
+**Not:** Bu düğüm, kaynak kodunda kullanımdan kaldırılmış olarak işaretlenmiştir.
+
 ## Girişler
 
 | Parametre | Açıklama | Veri Türü | Zorunlu | Aralık |
@@ -22,4 +24,4 @@ Bu düğüm, bir 3B model üzerinde akıllı yeniden topoloji gerçekleştirerek
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `13c2dce5f5fbc46a505d0366d8da1c4e762d3a64d11fae1bcceebd510b273f62`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

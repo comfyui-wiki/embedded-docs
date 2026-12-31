@@ -2,6 +2,8 @@
 
 此节点使用腾讯混元3D Pro API，根据一张或多张输入图像生成3D模型。它会处理图像、发送至API，并返回生成的GLB和OBJ格式3D模型文件，以及可选的纹理贴图。
 
+**注意：** 此节点在源代码中已标记为弃用。
+
 ## 输入
 
 | 参数 | 描述 | 数据类型 | 是否必填 | 范围 |
@@ -34,4 +36,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentImageToModelNode/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `dcf627a30c7680f652e158b54d73bdcaff56321134940cc36630342f3d34d52a`
+**Source fingerprint (SHA-256):** `e8794413171fa49db2e17acdda02d875f6287d88ac8992ee399de7162c0925fa`

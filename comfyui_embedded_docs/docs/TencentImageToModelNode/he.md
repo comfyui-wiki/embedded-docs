@@ -2,6 +2,8 @@
 
 צומת זה משתמש ב-API של Tencent Hunyuan3D Pro כדי ליצור מודל תלת-ממדי מתמונה קלט אחת או יותר. הוא מעבד את התמונות, שולח אותן ל-API, ומחזיר את קבצי המודל התלת-ממדי שנוצרו בפורמטים GLB ו-OBJ, יחד עם מפות טקסטורה אופציונליות.
 
+**הערה:** צומת זה מסומן כמיושן בקוד המקור.
+
 ## קלטים
 
 | פרמטר | תיאור | סוג נתונים | חובה | טווח |
@@ -34,4 +36,4 @@
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentImageToModelNode/he.md)
 
 ---
-**Source fingerprint (SHA-256):** `dcf627a30c7680f652e158b54d73bdcaff56321134940cc36630342f3d34d52a`
+**Source fingerprint (SHA-256):** `e8794413171fa49db2e17acdda02d875f6287d88ac8992ee399de7162c0925fa`
