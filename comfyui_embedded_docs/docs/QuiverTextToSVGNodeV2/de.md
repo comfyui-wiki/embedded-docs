@@ -1,8 +1,10 @@
-# Quiver Text zu SVG
+# Quiver Text zu SVG (Legacy)
 
 Erzeugen Sie mit Quiver AI eine skalierbare Vektorgrafik (SVG) aus einem Text-Prompt. Optionale Referenzbilder und Stilvorgaben können die Generierung leiten.
 
 Durch Auswahl eines `model` werden die unten aufgeführten modellspezifischen Parameter eingeblendet.
+
+**Hinweis:** Dieser Node ist im Quellcode als veraltet markiert.
 
 ## Eingaben
 
@@ -38,4 +40,4 @@ Durch Auswahl eines `model` werden die unten aufgeführten modellspezifischen Pa
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/de.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

@@ -1,8 +1,10 @@
-# تحويل صورة Quiver إلى SVG
+# تحويل صورة Quiver إلى SVG (قديم)
 
 تحويل صورة نقطية إلى رسم متجهي قابل للتحجيم (SVG) باستخدام Quiver AI. تُرسل الصورة إلى واجهة API الخاصة بـ Quiver AI، والتي تعيد النتيجة المتجهة.
 
 يؤدي اختيار `model` إلى إظهار المعاملات الخاصة بالنموذج المدرجة أدناه.
+
+**ملاحظة:** هذه العقدة مُعلّمة كمهملة (deprecated) في الكود المصدري.
 
 ## المدخلات
 
@@ -38,4 +40,4 @@
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/ar.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

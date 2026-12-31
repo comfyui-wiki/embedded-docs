@@ -1,8 +1,10 @@
-# Quiver 图像转 SVG
+# Quiver 图像转 SVG（旧版）
 
 使用 Quiver AI 将栅格图像矢量化可缩放的矢量图形（SVG）。图像会发送到 Quiver AI 的 API，由 API 返回矢量化结果。
 
 选择 `model` 后，会显示下面列出的模型专用参数。
+
+**注意：** 此节点在源代码中已标记为弃用。
 
 ## 输入
 
@@ -38,4 +40,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

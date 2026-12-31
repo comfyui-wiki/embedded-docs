@@ -1,8 +1,10 @@
-# Quiver 画像からSVGへ
+# Quiver 画像からSVGへ（レガシー）
 
 Quiver AI を使用して、ラスター画像をスケーラブルベクターグラフィック（SVG）にベクター化します。画像は Quiver AI の API に送信され、ベクター化された結果が返されます。
 
 `model` を選択すると、以下に示すモデル固有のパラメータが表示されます。
+
+**注：** このノードはソースコード上で非推奨としてマークされています。
 
 ## 入力
 
@@ -38,4 +40,4 @@ Quiver AI を使用して、ラスター画像をスケーラブルベクター�
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

@@ -1,8 +1,10 @@
-# Quiver Image to SVG
+# Quiver Image to SVG (Legacy)
 
 Vectorize a raster image into a scalable vector graphic (SVG) with Quiver AI. The image is sent to Quiver AI's API, which returns the vectorized result.
 
 Selecting a `model` reveals the model-specific parameters listed below.
+
+**Note:** This node is marked as deprecated in the source code.
 
 ## Inputs
 
@@ -38,4 +40,4 @@ Selecting a `model` reveals the model-specific parameters listed below.
 > This documentation was AI-generated. If you find any errors or have suggestions for improvement, please feel free to contribute! [Edit on GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/en.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`

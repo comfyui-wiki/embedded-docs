@@ -1,8 +1,10 @@
-# Quiver Metinden SVG'ye
+# Quiver Metinden SVG'ye (Eski)
 
 Quiver AI ile bir metin isteminden ölçeklenebilir vektör grafik (SVG) oluşturun. İsteğe bağlı referans görseller ve stil talimatları üretimi yönlendirebilir.
 
 Bir `model` seçildiğinde, aşağıda listelenen modele özgü parametreler görünür.
+
+**Not:** Bu düğüm, kaynak kodunda kullanımdan kaldırılmış olarak işaretlenmiştir.
 
 ## Girdiler
 
@@ -38,4 +40,4 @@ Bir `model` seçildiğinde, aşağıda listelenen modele özgü parametreler gö
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

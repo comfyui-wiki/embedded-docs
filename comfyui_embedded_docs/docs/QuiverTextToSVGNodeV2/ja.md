@@ -1,8 +1,10 @@
-# Quiver テキストから SVG
+# Quiver テキストから SVG（レガシー）
 
 テキストプロンプトから Quiver AI でスケーラブルベクターグラフィック（SVG）を生成します。オプションの参照画像とスタイル指示により、生成を誘導できます。
 
 `model` を選択すると、以下に示すモデル固有のパラメータが表示されます。
+
+**注：** このノードはソースコード上で非推奨としてマークされています。
 
 ## 入力
 
@@ -38,4 +40,4 @@
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

@@ -1,8 +1,10 @@
-# Quiver 文本转 SVG
+# Quiver 文本转 SVG（旧版）
 
 使用 Quiver AI 根据文本提示生成可缩放矢量图形（SVG）。可选的参考图像和样式说明可用于引导生成。
 
 选择 `model` 会显示下方列出的模型专属参数。
+
+**注意：** 此节点在源代码中已标记为弃用。
 
 ## 输入
 
@@ -38,4 +40,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

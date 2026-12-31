@@ -1,8 +1,10 @@
-# Quiver من نص إلى SVG
+# Quiver من نص إلى SVG (قديم)
 
 أنشئ رسمًا متجهيًا قابلًا للتوسع (SVG) من موجّه نصي باستخدام Quiver AI. يمكن للصور المرجعية الاختيارية وتعليمات النمط أن توجّه عملية التوليد.
 
 يؤدي تحديد `model` إلى إظهار المعاملات الخاصة بالنموذج المدرجة أدناه.
+
+**ملاحظة:** هذه العقدة مُعلّمة كمهملة (deprecated) في الكود المصدري.
 
 ## المدخلات
 
@@ -38,4 +40,4 @@
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverTextToSVGNodeV2/ar.md)
 
 ---
-**Source fingerprint (SHA-256):** `a76184592a0c3a24d2758056e0823d8aa8e2684c27659caa2ee1772131cf8d8c`
+**Source fingerprint (SHA-256):** `84acd6f9a74ecbf76017dfc78b2dab9f93c5d87140457fa0b7d7005f604948dc`

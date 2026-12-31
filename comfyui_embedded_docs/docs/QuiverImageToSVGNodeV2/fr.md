@@ -1,8 +1,10 @@
-# Image Quiver en SVG
+# Image Quiver en SVG (hérité)
 
 Vectorisez une image raster en un graphique vectoriel évolutif (SVG) avec Quiver AI. L'image est envoyée à l'API de Quiver AI, qui renvoie le résultat vectorisé.
 
 La sélection d'un `model` révèle les paramètres spécifiques au modèle listés ci-dessous.
+
+**Remarque :** Ce nœud est marqué comme obsolète dans le code source.
 
 ## Entrées
 
@@ -38,4 +40,4 @@ La sélection d'un `model` révèle les paramètres spécifiques au modèle list
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/QuiverImageToSVGNodeV2/fr.md)
 
 ---
-**Source fingerprint (SHA-256):** `3531975fd46f5514e6d13b73bbbda413b7a08d8e36afeea73945ae7ea68d7216`
+**Source fingerprint (SHA-256):** `c1436e539f5b7710d3bdc054b1af7d349dcc963c09f55dc5c967b68a1cda0905`
