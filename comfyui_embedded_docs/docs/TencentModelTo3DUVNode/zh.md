@@ -2,6 +2,8 @@
 
 此节点使用腾讯混元3D API对3D模型执行UV展开操作。它接收一个3D模型文件作为输入，将其发送至API进行处理，并以OBJ和FBX格式返回处理后的模型，同时附带生成的UV纹理图像。输入模型的面数必须少于30,000个。
 
+**注意：** 此节点在源代码中已标记为弃用。
+
 ## 输入
 
 | 参数 | 描述 | 数据类型 | 是否必填 | 范围 |
@@ -20,4 +22,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

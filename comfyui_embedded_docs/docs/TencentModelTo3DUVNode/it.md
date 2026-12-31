@@ -2,6 +2,8 @@
 
 Questo nodo utilizza l'API Tencent Hunyuan3D per eseguire lo svolgimento UV su un modello 3D. Prende in input un file di modello 3D, lo invia all'API per l'elaborazione e restituisce il modello elaborato nei formati OBJ e FBX insieme a un'immagine di texture UV generata. Il modello di input deve avere meno di 30.000 facce.
 
+**Nota:** Questo nodo è contrassegnato come deprecato nel codice sorgente.
+
 ## Input
 
 | Parametro | Descrizione | Tipo di dati | Obbligatorio | Intervallo |
@@ -15,9 +17,9 @@ Questo nodo utilizza l'API Tencent Hunyuan3D per eseguire lo svolgimento UV su u
 |-------------|-------------|-----------|
 | `OBJ` | Il file del modello 3D elaborato in formato OBJ. | FILE3D |
 | `FBX` | Il file del modello 3D elaborato in formato FBX. | FILE3D |
-| `uv_image` | L'immagine di texture UV generata. | IMAGE |
+| `immagine_uv` | L'immagine di texture UV generata. | IMAGE |
 
 > Questa documentazione è stata generata dall'IA. Se trovi errori o hai suggerimenti per migliorarla, sentiti libero di contribuire! [Modifica su GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/it.md)
 
 ---
-**Source fingerprint (SHA-256):** `b69519df055043555ab7f4d75cfb3b77b9011d5a8e93d0b3ba30c7a8674bd2cb`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

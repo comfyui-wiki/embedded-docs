@@ -2,6 +2,8 @@
 
 此节点使用腾讯 Hunyuan3D Pro API 从文本描述生成 3D 模型。它会发送请求创建生成任务，轮询结果，并下载最终的 GLB 和 OBJ 格式模型文件。
 
+**注意：** 此节点在源代码中已标记为弃用。
+
 ## 输入
 
 | 参数 | 描述 | 数据类型 | 必填 | 范围 |
@@ -28,4 +30,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

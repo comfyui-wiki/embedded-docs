@@ -2,6 +2,8 @@
 
 Dieser Node führt eine intelligente Retopologie an einem 3D-Modell durch und erzeugt automatisch ein neues, saubereres Mesh mit optimierter Polygonanzahl. Er stellt eine Verbindung zu einer Tencent Hunyuan 3D API her, um das Modell zu verarbeiten, und unterstützt die Dateiformate GLB und OBJ bis zu 200 MB. Der Node gibt das verarbeitete Modell als OBJ-Datei zurück.
 
+**Hinweis:** Dieser Node ist im Quellcode als veraltet markiert.
+
 ## Eingaben
 
 | Parameter | Beschreibung | Datentyp | Erforderlich | Bereich |
@@ -22,4 +24,4 @@ Dieser Node führt eine intelligente Retopologie an einem 3D-Modell durch und er
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/de.md)
 
 ---
-**Source fingerprint (SHA-256):** `effbccb4d239ffb6b575fc547dd54cbb61aa4508502345cb5bef1d66b320926b`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

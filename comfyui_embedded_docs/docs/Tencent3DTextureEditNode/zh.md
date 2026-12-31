@@ -2,6 +2,8 @@
 
 此节点使用腾讯 Hunyuan3D API 编辑 3D 模型的纹理。您需要提供一个 3D 模型以及所需更改的文本描述，节点将根据您的提示返回一个纹理已重新绘制的新版本模型。
 
+**注意：** 此节点在源代码中已标记为弃用。
+
 ## 输入
 
 | 参数 | 描述 | 数据类型 | 是否必填 | 取值范围 |
@@ -23,4 +25,4 @@
 > 本文档由 AI 生成。如果您发现任何错误或有改进建议，欢迎贡献！ [在 GitHub 上编辑](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/zh.md)
 
 ---
-**Source fingerprint (SHA-256):** `c8e81fcfc24707746b8d1291d31aff325523cd93a627b896402ce1b5a96c7e87`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

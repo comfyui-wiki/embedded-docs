@@ -2,6 +2,8 @@
 
 Ce nœud utilise l'API Tencent Hunyuan3D pour modifier les textures d'un modèle 3D. Vous fournissez un modèle 3D et une description textuelle des modifications souhaitées, et le nœud renvoie une nouvelle version du modèle dont les textures ont été redessinées selon votre instruction.
 
+**Remarque :** Ce nœud est marqué comme obsolète dans le code source.
+
 ## Entrées
 
 | Paramètre | Description | Type de données | Requis | Plage |
@@ -23,4 +25,4 @@ Ce nœud utilise l'API Tencent Hunyuan3D pour modifier les textures d'un modèle
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/fr.md)
 
 ---
-**Source fingerprint (SHA-256):** `c8e81fcfc24707746b8d1291d31aff325523cd93a627b896402ce1b5a96c7e87`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

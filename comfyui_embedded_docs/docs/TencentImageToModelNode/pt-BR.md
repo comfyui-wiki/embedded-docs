@@ -2,6 +2,8 @@
 
 Este nó utiliza a API Hunyuan3D Pro da Tencent para gerar um modelo 3D a partir de uma ou mais imagens de entrada. Ele processa as imagens, as envia para a API e retorna os arquivos do modelo 3D gerado nos formatos GLB e OBJ, juntamente com mapas de textura opcionais.
 
+**Nota:** Este nó está marcado como obsoleto no código-fonte.
+
 ## Entradas
 
 | Parâmetro | Descrição | Tipo de Dados | Obrigatório | Faixa |
@@ -34,4 +36,4 @@ Este nó utiliza a API Hunyuan3D Pro da Tencent para gerar um modelo 3D a partir
 > Esta documentação foi gerada por IA. Se você encontrar erros ou tiver sugestões de melhoria, sinta-se à vontade para contribuir! [Editar no GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentImageToModelNode/pt-BR.md)
 
 ---
-**Source fingerprint (SHA-256):** `dcf627a30c7680f652e158b54d73bdcaff56321134940cc36630342f3d34d52a`
+**Source fingerprint (SHA-256):** `e8794413171fa49db2e17acdda02d875f6287d88ac8992ee399de7162c0925fa`

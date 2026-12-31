@@ -2,6 +2,8 @@
 
 צומת זה משתמש ב-API של Tencent Hunyuan3D כדי לערוך את הטקסטורות של מודל תלת-ממדי. אתם מספקים מודל תלת-ממדי ותיאור טקסטואלי של השינויים הרצויים, והצומת מחזיר גרסה חדשה של המודל שטקסטורותיו מצוירות מחדש בהתאם להנחיה שלכם.
 
+**הערה:** צומת זה מסומן כמיושן בקוד המקור.
+
 ## קלטים
 
 | פרמטר | תיאור | סוג נתונים | נדרש | טווח |
@@ -23,4 +25,4 @@
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/Tencent3DTextureEditNode/he.md)
 
 ---
-**Source fingerprint (SHA-256):** `eedddc8bd47a4af6e45a516f2817e7c1dded575d9e28ea9b66a1d7a39b93526c`
+**Source fingerprint (SHA-256):** `9d89a1cd4386216b33e473d491f33ae79aa768ebfc2d2fbe410f4221d0e80a3d`

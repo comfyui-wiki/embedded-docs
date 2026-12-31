@@ -2,6 +2,8 @@
 
 此節點使用騰訊的 Hunyuan3D Pro API，從文字描述生成 3D 模型。它會發送請求以建立生成任務，輪詢結果，並下載最終的 GLB 和 OBJ 格式模型檔案。
 
+**注意：** 此節點在原始碼中標記為已棄用。
+
 ## 輸入
 
 | 參數 | 描述 | 資料類型 | 必要 | 範圍 |
@@ -28,4 +30,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

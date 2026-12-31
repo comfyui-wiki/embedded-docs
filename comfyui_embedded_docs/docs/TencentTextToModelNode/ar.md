@@ -2,6 +2,8 @@
 
 هذه العقدة تستخدم واجهة برمجة تطبيقات Hunyuan3D Pro من Tencent لإنشاء نموذج ثلاثي الأبعاد من وصف نصي. تقوم بإرسال طلب لإنشاء مهمة توليد، والاستعلام عن النتيجة، وتنزيل ملفات النموذج النهائية بتنسيقات GLB و OBJ.
 
+**ملاحظة:** هذه العقدة مُعلّمة كمهملة (deprecated) في الكود المصدري.
+
 ## المدخلات
 
 | المعامل | الوصف | نوع البيانات | إلزامي | النطاق |
@@ -28,4 +30,4 @@
 > تم إنشاء هذه الوثيقة بواسطة الذكاء الاصطناعي. إذا وجدت أي أخطاء أو لديك اقتراحات للتحسين، فلا تتردد في المساهمة! [تحرير على GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/ar.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

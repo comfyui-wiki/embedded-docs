@@ -2,6 +2,8 @@
 
 צומת זה משתמש ב-API של Tencent's Hunyuan3D Pro כדי ליצור מודל תלת-ממד מתיאור טקסטואלי. הוא שולח בקשה ליצירת משימת יצירה, מבצע polling לתוצאה, ומוריד את קבצי המודל הסופיים בפורמטים GLB ו-OBJ.
 
+**הערה:** צומת זה מסומן כמיושן בקוד המקור.
+
 ## קלטים
 
 | פרמטר | תיאור | סוג נתונים | נדרש | טווח |
@@ -28,4 +30,4 @@
 > מסמך זה נוצר על ידי בינה מלאכותית. אם מצאתם שגיאות או שיש לכם הצעות לשיפור, אתם מוזמנים לתרום! [עריכה ב-GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/he.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

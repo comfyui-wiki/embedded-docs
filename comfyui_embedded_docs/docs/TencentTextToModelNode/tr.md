@@ -2,6 +2,8 @@
 
 Bu düğüm, Tencent'in Hunyuan3D Pro API'sini kullanarak bir metin açıklamasından 3B model oluşturur. Bir oluşturma görevi oluşturmak için istek gönderir, sonucu yoklar ve nihai model dosyalarını GLB ve OBJ formatlarında indirir.
 
+**Not:** Bu düğüm, kaynak kodunda kullanımdan kaldırılmış olarak işaretlenmiştir.
+
 ## Girdiler
 
 | Parametre | Açıklama | Veri Türü | Zorunlu | Aralık |
@@ -28,4 +30,4 @@ Bu düğüm, Tencent'in Hunyuan3D Pro API'sini kullanarak bir metin açıklamas�
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

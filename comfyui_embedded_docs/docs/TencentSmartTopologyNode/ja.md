@@ -2,6 +2,8 @@
 
 このノードは、3Dモデルに対してスマートリトポロジを実行し、最適化されたポリゴン数の新しいクリーンなメッシュを自動生成します。Tencent Hunyuan 3D APIに接続してモデルを処理し、最大200MBまでのGLBおよびOBJファイル形式に対応しています。処理後のモデルはOBJファイルとして出力されます。
 
+**注：** このノードはソースコード上で非推奨としてマークされています。
+
 ## 入力
 
 | パラメータ | 説明 | データ型 | 必須 | 範囲 |
@@ -22,4 +24,4 @@
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `13c2dce5f5fbc46a505d0366d8da1c4e762d3a64d11fae1bcceebd510b273f62`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

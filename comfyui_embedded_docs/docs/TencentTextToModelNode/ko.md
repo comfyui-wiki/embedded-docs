@@ -2,6 +2,8 @@
 
 이 노드는 Tencent의 Hunyuan3D Pro API를 사용하여 텍스트 설명으로부터 3D 모델을 생성합니다. 생성 작업 요청을 전송하고, 결과를 폴링하며, 최종 모델 파일을 GLB 및 OBJ 형식으로 다운로드합니다.
 
+**참고:** 이 노드는 소스 코드에서 사용 중단(deprecated)으로 표시되어 있습니다.
+
 ## 입력
 
 | 매개변수 | 설명 | 데이터 타입 | 필수 여부 | 범위 |
@@ -28,4 +30,4 @@
 > 이 문서는 AI에 의해 생성되었습니다. 오류를 발견하거나 개선 제안이 있으시면 기여해 주세요! [GitHub에서 편집](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentTextToModelNode/ko.md)
 
 ---
-**Source fingerprint (SHA-256):** `1cf725b31363aa04c39d134c09f8dbb3ca528c8790abb8e30c687899adbf3b3c`
+**Source fingerprint (SHA-256):** `548bd7f21ed3d6f33833ab5092c2aa2063b5fe3d682011562a5f74a7c4d5ceb3`

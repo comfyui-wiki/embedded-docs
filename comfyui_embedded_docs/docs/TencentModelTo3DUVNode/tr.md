@@ -2,6 +2,8 @@
 
 Bu düğüm, bir 3B model üzerinde UV açılımı (UV unfolding) gerçekleştirmek için Tencent Hunyuan3D API'sini kullanır. Giriş olarak bir 3B model dosyası alır, işlenmek üzere API'ye gönderir ve işlenmiş modeli OBJ ve FBX formatlarında, ayrıca oluşturulan UV doku görüntüsüyle birlikte döndürür. Giriş modeli 30.000'den az yüze sahip olmalıdır.
 
+**Not:** Bu düğüm, kaynak kodunda kullanımdan kaldırılmış olarak işaretlenmiştir.
+
 ## Girişler
 
 | Parametre | Açıklama | Veri Türü | Zorunlu | Aralık |
@@ -20,4 +22,4 @@ Bu düğüm, bir 3B model üzerinde UV açılımı (UV unfolding) gerçekleştir
 > Bu belge yapay zeka tarafından oluşturulmuştur. Herhangi bir hata bulursanız veya iyileştirme önerileriniz varsa, katkıda bulunmaktan çekinmeyin! [GitHub'da Düzenle](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/tr.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

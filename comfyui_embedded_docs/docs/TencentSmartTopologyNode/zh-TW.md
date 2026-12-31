@@ -2,6 +2,8 @@
 
 此節點對 3D 模型執行智慧型重新拓撲，自動建立一個具有最佳化多邊形數量的全新、更乾淨的網格。它連接到騰訊混元 3D API 來處理模型，支援最大 200MB 的 GLB 和 OBJ 檔案格式。該節點以 OBJ 檔案形式返回處理後的模型。
 
+**注意：** 此節點在原始碼中標記為已棄用。
+
 ## 輸入
 
 | 參數 | 說明 | 資料類型 | 必要 | 範圍 |
@@ -22,4 +24,4 @@
 > 本文檔由 AI 生成。如果您發現任何錯誤或有改進建議，歡迎貢獻！ [在 GitHub 上編輯](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentSmartTopologyNode/zh-TW.md)
 
 ---
-**Source fingerprint (SHA-256):** `13c2dce5f5fbc46a505d0366d8da1c4e762d3a64d11fae1bcceebd510b273f62`
+**Source fingerprint (SHA-256):** `19ba5c0e00ecbd48f48d2bedde735d376f62070e24b8ccd7f33a59b83105b1ae`

@@ -2,6 +2,8 @@
 
 Dieser Node verwendet die Tencent Hunyuan3D API, um eine UV-Entfaltung an einem 3D-Modell durchzuführen. Er nimmt eine 3D-Modell-Datei als Eingabe entgegen, sendet sie zur Verarbeitung an die API und gibt das verarbeitete Modell in den Formaten OBJ und FBX sowie ein generiertes UV-Texturbild zurück. Das Eingabemodell muss weniger als 30.000 Flächen haben.
 
+**Hinweis:** Dieser Node ist im Quellcode als veraltet markiert.
+
 ## Eingaben
 
 | Parameter | Beschreibung | Datentyp | Erforderlich | Bereich |
@@ -20,4 +22,4 @@ Dieser Node verwendet die Tencent Hunyuan3D API, um eine UV-Entfaltung an einem 
 > Diese Dokumentation wurde von KI generiert. Wenn Sie Fehler finden oder Verbesserungsvorschläge haben, tragen Sie gerne dazu bei! [Auf GitHub bearbeiten](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/de.md)
 
 ---
-**Source fingerprint (SHA-256):** `b69519df055043555ab7f4d75cfb3b77b9011d5a8e93d0b3ba30c7a8674bd2cb`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

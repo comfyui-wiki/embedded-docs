@@ -2,6 +2,8 @@
 
 このノードは、Tencent Hunyuan3D APIを使用して3DモデルのUV展開を実行します。3Dモデルファイルを入力として受け取り、APIに送信して処理し、処理済みのモデルをOBJおよびFBX形式で、生成されたUVテクスチャ画像とともに返します。入力モデルの面数は30,000未満である必要があります。
 
+**注：** このノードはソースコード上で非推奨としてマークされています。
+
 ## 入力
 
 | パラメータ | 説明 | データ型 | 必須 | 範囲 |
@@ -20,4 +22,4 @@
 > このドキュメントは AI によって生成されました。エラーを見つけた場合や改善のご提案がある場合は、ぜひ貢献してください！ [GitHub で編集](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/ja.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`

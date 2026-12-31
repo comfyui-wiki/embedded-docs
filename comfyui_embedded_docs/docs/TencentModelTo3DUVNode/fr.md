@@ -2,6 +2,8 @@
 
 Ce nœud utilise l'API Tencent Hunyuan3D pour effectuer un dépliage UV sur un modèle 3D. Il prend un fichier de modèle 3D en entrée, l'envoie à l'API pour traitement, puis retourne le modèle traité aux formats OBJ et FBX ainsi qu'une image de texture UV générée. Le modèle d'entrée doit comporter moins de 30 000 faces.
 
+**Remarque :** Ce nœud est marqué comme obsolète dans le code source.
+
 ## Entrées
 
 | Paramètre | Description | Type de données | Requis | Plage |
@@ -20,4 +22,4 @@ Ce nœud utilise l'API Tencent Hunyuan3D pour effectuer un dépliage UV sur un m
 > Cette documentation a été générée par IA. Si vous trouvez des erreurs ou avez des suggestions d'amélioration, n'hésitez pas à contribuer ! [Modifier sur GitHub](https://github.com/Comfy-Org/embedded-docs/blob/main/comfyui_embedded_docs/docs/TencentModelTo3DUVNode/fr.md)
 
 ---
-**Source fingerprint (SHA-256):** `16bf094cfc3146e9d302d73862d2080b94c5aa2d575221d3c8316a3cf69fc5e1`
+**Source fingerprint (SHA-256):** `b040feae3acf6b22a086b9b60a7f1c6b930666ed4c6ded26c6a607c3f9d00f56`
